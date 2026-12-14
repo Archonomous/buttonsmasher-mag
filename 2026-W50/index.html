@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Button Smasher Mag #001 · Dec 7–13, 2026</title>
+<meta name="description" content="Issue #001: League and TFT land on Roblox, The Game Awards, Cloud Play, the CS2 Major final, Tencent&#39;s Ubisoft cheque and a stacked Creator Corner.">
+<style>
+@font-face{font-family:'Bungee';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/bungee-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/archivo-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:400;font-style:italic;font-display:swap;src:url('fonts/archivo-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:600;font-style:normal;font-display:swap;src:url('fonts/archivo-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:700;font-style:normal;font-display:swap;src:url('fonts/archivo-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:800;font-style:normal;font-display:swap;src:url('fonts/archivo-latin-900-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:900;font-style:normal;font-display:swap;src:url('fonts/archivo-latin-900-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-weight:900;font-style:italic;font-display:swap;src:url('fonts/archivo-latin-900-italic.woff2') format('woff2');}
+@font-face{font-family:'Space Mono';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/space-mono-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Space Mono';font-weight:700;font-style:normal;font-display:swap;src:url('fonts/space-mono-latin-700-normal.woff2') format('woff2');}
+:root {
+  --ink: #0A0A0F; --pink: #FF2E88; --pink-deep: #C4115F; --volt: #FFE600;
+  --cyan: #00C2FF; --paper: #F7F3EA; --night: #1A0B2E; --night-deep: #0E0619;
+  --sec: var(--pink); --sec-ink: #fff;
+}
+.s-front { --sec: #FF2E88; --sec-ink: #ffffff; }
+.s-leads { --sec: #FF2E88; --sec-ink: #ffffff; }
+.s-roblox { --sec: #00C2FF; --sec-ink: #0A0A0F; }
+.s-pc { --sec: #FFE600; --sec-ink: #0A0A0F; }
+.s-console { --sec: #8B5CFF; --sec-ink: #ffffff; }
+.s-esports { --sec: #FF7A1A; --sec-ink: #0A0A0F; }
+.s-biz { --sec: #19C37D; --sec-ink: #0A0A0F; }
+.s-creator { --sec: #0A0A0F; --sec-ink: #FFE600; }
+.s-back { --sec: #D9D2C2; --sec-ink: #0A0A0F; }
+
+* { box-sizing: border-box; }
+html { background: var(--night-deep); }
+body { margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 16.5px; line-height: 1.55; color: var(--ink); }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.mag { max-width: 880px; margin: 0 auto; background: var(--paper); }
+
+/* ---------- brand atoms ---------- */
+.display { font-family: 'Bungee', 'Arial Black', sans-serif; font-weight: 400; letter-spacing: 0.005em; line-height: 0.95; }
+.slab { display: inline-block; font-family: 'Archivo', sans-serif; font-weight: 900; font-style: italic; text-transform: uppercase;
+  padding: 0.12em 0.45em 0.16em; box-shadow: 0.18em 0.18em 0 var(--sh, var(--ink)); line-height: 1.05; }
+.slab.paper { background: var(--paper); color: var(--ink); --sh: var(--pink); }
+.slab.volt { background: var(--volt); color: var(--ink); --sh: var(--cyan); }
+.slab.pink { background: var(--pink); color: #fff; }
+.slab.cyan { background: var(--cyan); color: var(--ink); }
+.slab.ink { background: var(--ink); color: var(--paper); --sh: var(--pink); }
+.mono { font-family: 'Space Mono', monospace; }
+.bug { display: inline-block; font-family: 'Archivo'; font-weight: 900; font-style: italic; font-size: 0.72em; letter-spacing: 0.06em;
+  padding: 0.18em 0.6em 0.24em; box-shadow: 3px 3px 0 var(--ink); text-transform: uppercase; }
+.bug.NEW, .bug.LIVE { background: var(--pink); color: #fff; }
+.bug.FREE, .bug.DEAL, .bug.TAKE { background: var(--volt); color: var(--ink); }
+.bug.BETA, .bug.SOON, .bug.CORRECTION { background: var(--cyan); color: var(--ink); }
+.bug.RUMOR { background: var(--paper); color: var(--ink); box-shadow: 3px 3px 0 var(--pink); outline: 2px solid var(--ink); }
+.chip { font-family: 'Space Mono'; font-size: 0.68em; background: #fff; border: 1.5px solid var(--ink); padding: 0.05em 0.5em; text-decoration: none; white-space: nowrap; }
+.chip b { color: var(--pink-deep); }
+.srcs { display: flex; flex-wrap: wrap; gap: 0.4em; margin-top: 0.6em; }
+
+/* ---------- full pages: covers and section openers ---------- */
+.page { position: relative; overflow: hidden; container-type: inline-size; }
+.cover { aspect-ratio: 8.5 / 11; background: var(--night); color: var(--paper); }
+.cover .art { position: absolute; inset: 0; }
+.cover .art svg { width: 100%; height: 100%; display: block; }
+.cover .scan { position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,0.13) 0 1px, transparent 1px 3px); mix-blend-mode: multiply; }
+.cover .osd { position: absolute; top: 2.6cqw; left: 4.6cqw; right: 4.6cqw; display: flex; justify-content: space-between;
+  font-family: 'Space Mono'; font-weight: 700; font-size: 1.55cqw; letter-spacing: 0.14em; color: #7CFF6B; text-shadow: 0 0 0.9cqw rgba(124,255,107,0.6); }
+.masthead { position: absolute; top: 5.4cqw; left: 4.2cqw; right: 3cqw; }
+.masthead .w1, .masthead .w2 { display: block; font-family: 'Bungee'; line-height: 0.86; color: var(--paper);
+  text-shadow: -0.03em 0 0 var(--pink), 0.03em 0 0 var(--cyan), 0.05em 0.07em 0 var(--ink); }
+.masthead .w1 { font-size: 16.9cqw; letter-spacing: -0.005em; }
+.masthead .w2 { font-size: 12.9cqw; margin-top: 0.6cqw; }
+.masthead .tab { position: absolute; right: 2.2cqw; top: 17.6cqw; font-size: 5.3cqw; transform: rotate(-4deg); --sh: var(--cyan); }
+.front .lines { position: absolute; right: 4.6cqw; bottom: 22.5cqw; width: 31cqw; display: flex; flex-direction: column; gap: 1.7cqw; text-align: right; align-items: flex-end; }
+.front .line .k { font-family: 'Space Mono'; font-weight: 700; font-size: 1.5cqw; letter-spacing: 0.14em; text-transform: uppercase;
+  display: inline-block; background: var(--sec); color: var(--sec-ink); padding: 0.15cqw 0.9cqw; }
+.front .line .t { display: block; font-family: 'Archivo'; font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 2.9cqw; line-height: 1.02;
+  margin-top: 0.6cqw; text-shadow: 0.08em 0.08em 0 var(--ink); }
+.front .main { position: absolute; left: 4.6cqw; right: 36cqw; bottom: 9.4cqw; }
+.front .main .kick { font-size: 2.5cqw; transform: rotate(-2deg); margin-bottom: 1.6cqw; }
+.front .main h1 { margin: 0; font-family: 'Bungee'; font-weight: 400; font-size: 12.4cqw; line-height: 0.84; color: var(--volt);
+  text-shadow: 0.045em 0.055em 0 var(--ink), 0.075em 0.085em 0 var(--pink); letter-spacing: -0.01em; }
+.front .main h1 span { display: block; }
+.front .main h1 span:nth-child(2) { color: var(--paper); }
+.front .main .sub { display: inline-block; margin-top: 2.6cqw; font-weight: 800; font-size: 2.3cqw; line-height: 1.2; background: var(--ink); color: var(--paper); padding: 0.7cqw 1.4cqw; }
+.cover .strip { position: absolute; left: 0; right: 0; bottom: 0; height: 6.2cqw; background: var(--ink); display: flex; align-items: center; justify-content: space-between;
+  padding: 0 4.6cqw; font-family: 'Space Mono'; font-weight: 700; font-size: 1.55cqw; letter-spacing: 0.12em; color: var(--paper); border-top: 0.6cqw solid var(--pink); }
+.cover .qr { position: absolute; right: 4.6cqw; bottom: 8.4cqw; width: 9.6cqw; background: var(--paper); padding: 0.9cqw; box-shadow: 0.8cqw 0.8cqw 0 var(--ink); outline: 0.35cqw solid var(--ink); z-index: 6; line-height: 0; }
+.cover .qr svg { width: 100%; height: auto; display: block; }
+.cover .qr span { display: block; font-family: 'Space Mono'; font-weight: 700; font-size: 1.05cqw; letter-spacing: 0.1em; line-height: 1; color: var(--ink); text-align: center; margin-top: 0.7cqw; }
+.back .copy { position: absolute; left: 6cqw; right: 6cqw; bottom: 12cqw; }
+.back .copy h2 { margin: 0 0 3cqw; font-family: 'Bungee'; font-weight: 400; font-size: 12.6cqw; line-height: 0.86; color: var(--paper);
+  text-shadow: 0.045em 0.055em 0 var(--ink), 0.075em 0.085em 0 var(--pink); }
+.back .copy h2 span { display: block; } .back .copy h2 span:nth-child(2) { color: var(--volt); }
+.back .socials { display: flex; flex-wrap: wrap; gap: 1.8cqw 2.2cqw; align-items: center; }
+.back .socials a { text-decoration: none; }
+.back .socials .slab { font-size: 2.7cqw; }
+.back .handle { font-family: 'Space Mono'; font-weight: 700; font-size: 2.5cqw; margin-top: 2.4cqw; color: var(--paper); }
+.back .next { display: inline-block; margin-top: 3.4cqw; font-size: 2.3cqw; transform: rotate(-2deg); }
+.back .tagline { position: absolute; right: 5cqw; top: 9cqw; width: 37cqw; text-align: right; font-family: 'Archivo'; font-weight: 900; font-style: italic; text-transform: uppercase;
+  font-size: 4.3cqw; line-height: 1; text-shadow: 0.07em 0.07em 0 var(--ink); }
+.back .tagline em { color: var(--volt); font-style: inherit; }
+
+.opener { background: var(--sec); color: var(--sec-ink); padding: 9cqw 7cqw 12cqw; min-height: 70cqw; }
+.opener::before { content: ""; position: absolute; inset: 0; opacity: 0.16;
+  background-image: radial-gradient(circle, currentColor 0.42cqw, transparent 0.5cqw); background-size: 2.3cqw 2.3cqw;
+  -webkit-mask-image: linear-gradient(200deg, #000 0%, transparent 55%); mask-image: linear-gradient(200deg, #000 0%, transparent 55%); }
+.opener > * { position: relative; }
+.opener .no { position: absolute; right: 4cqw; bottom: 7cqw; font-family: 'Bungee'; font-size: 52cqw; line-height: 0.76; opacity: 0.2; letter-spacing: -0.04em; }
+.opener .eyebrow { font-family: 'Space Mono'; font-weight: 700; font-size: 1.7cqw; letter-spacing: 0.18em; text-transform: uppercase; margin: 6cqw 0 2cqw; }
+.opener h2 { margin: 0; font-family: 'Bungee'; font-weight: 400; font-size: 15cqw; line-height: 0.86; text-shadow: 0.05em 0.06em 0 var(--ink); }
+.opener.dark-ink h2 { text-shadow: 0.05em 0.06em 0 #fff; }
+.opener .kicker { font-weight: 800; font-size: 3.5cqw; line-height: 1.2; max-width: 70cqw; margin: 4cqw 0 0; }
+.opener ol { list-style: none; margin: 7cqw 0 0; padding: 0; max-width: 72cqw; counter-reset: o; }
+.opener li { counter-increment: o; display: grid; grid-template-columns: 5.6cqw 1fr; align-items: baseline; padding: 1.6cqw 0; border-top: 0.3cqw solid currentColor;
+  font-weight: 800; font-size: 2.8cqw; line-height: 1.2; }
+.opener li:last-child { border-bottom: 0.3cqw solid currentColor; }
+.opener li::before { content: counter(o, decimal-leading-zero); font-family: 'Space Mono'; font-weight: 700; font-size: 1.7cqw; }
+.opener .foot { position: absolute; left: 7cqw; right: 7cqw; bottom: 4.4cqw; display: flex; justify-content: space-between; font-family: 'Space Mono'; font-weight: 700; font-size: 1.45cqw; letter-spacing: 0.14em; }
+
+/* ---------- flowing pages ---------- */
+.flow { padding: 44px 48px 36px; }
+.sec-tag { display: inline-block; font-family: 'Space Mono'; font-weight: 700; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; background: var(--sec); color: var(--sec-ink); padding: 2px 9px; }
+.meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 9px; font-size: 15px; }
+.meta .date, .meta .plat { font-family: 'Space Mono'; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+.why { border-left: 7px solid var(--sec); padding: 2px 0 2px 12px; margin: 10px 0 4px; font-weight: 700; break-inside: avoid; }
+.why b { font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: 0.03em; margin-right: 5px; }
+.rule { height: 6px; background: var(--ink); box-shadow: 0 6px 0 var(--sec); margin: 0 0 30px; }
+
+/* front matter */
+.note-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; }
+.fm h2 { font-size: 46px; margin: 14px 0 18px; }
+.fm .ed { font-size: 18px; line-height: 1.55; margin: 0 0 14px; }
+.sig { font-family: 'Space Mono'; font-weight: 700; font-size: 13px; margin-top: 14px; }
+.sig span { color: var(--pink-deep); }
+.follow { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.follow .mono { font-weight: 700; font-size: 12px; letter-spacing: 0.12em; }
+.follow a { text-decoration: none; } .follow .slab { font-size: 14px; }
+.toc { list-style: none; margin: 0; padding: 0; }
+.toc li { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 2px solid var(--ink); }
+.toc li:first-child { border-top: 6px solid var(--ink); }
+.toc a { text-decoration: none; }
+.toc .t { font-family: 'Bungee'; font-size: 25px; line-height: 1; display: block; color: var(--sec); -webkit-text-stroke: 0.07em var(--ink); paint-order: stroke fill; text-shadow: 0.09em 0.09em 0 var(--ink); letter-spacing: 0.03em; padding-left: 0.08em; }
+.toc .inkc .t { color: var(--volt); }
+.toc .k { font-size: 13px; line-height: 1.3; color: #4a4458; display: block; margin-top: 7px; }
+.toc .n { font-family: 'Space Mono'; font-weight: 700; font-size: 10px; letter-spacing: 0.1em; white-space: nowrap; }
+.legend { margin-top: 30px; border: 2px dashed var(--ink); padding: 18px 20px 16px; font-size: 14px; position: relative; }
+.legend .lt { position: absolute; top: -0.75em; left: 14px; background: var(--paper); padding: 0 8px; font-family: 'Space Mono'; font-weight: 700; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; }
+.legend dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; column-gap: 16px; row-gap: 11px; align-items: center; }
+.legend dt, .legend dd { margin: 0; line-height: 1.25; }
+.legend .bug { margin: 0; }
+
+/* lead stories */
+.lead { padding-bottom: 34px; }
+.lead + .lead { border-top: 6px solid var(--ink); padding-top: 34px; }
+.lead h3 { font-size: 50px; margin: 6px 0 16px; line-height: 0.9; }
+.lead .dek { font-weight: 800; font-size: 21px; line-height: 1.3; margin: 0 0 22px; max-width: 34em; }
+.lead .cols { columns: 2; column-gap: 34px; }
+.lead .cols p { margin: 0 0 12px; }
+.lead figure { margin: 0 0 16px; break-inside: avoid; }
+.lead figure.hero { margin: 0 8px 0 0; }
+.herorow { display: grid; grid-template-columns: 1.75fr 1fr; gap: 26px; align-items: center; margin: 0 0 24px; break-inside: avoid; }
+.herorow.solo { grid-template-columns: 1fr; }
+.herorow aside .stat { margin: 0 6px 22px 0; } .herorow aside .pull { margin: 0; }
+@media (max-width: 640px) { .herorow { grid-template-columns: 1fr; } }
+.lead figure.hero img { max-height: none; width: 100% !important; }
+figure img { max-width: 100%; max-height: 330px; width: auto !important; display: block; }
+.long figure { margin: 2px 6px 12px 0; break-inside: avoid; }
+.long figure img { border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--sec); }
+.lead figure img { width: 100%; border: 4px solid var(--ink); box-shadow: 8px 8px 0 var(--sec); }
+figcaption { font-family: 'Space Mono'; font-size: 10.5px; margin-top: 12px; color: #5b5568; line-height: 1.35; }
+.stat { break-inside: avoid; background: var(--ink); color: var(--paper); padding: 16px 18px 14px; margin: 4px 6px 18px 0; box-shadow: 7px 7px 0 var(--sec); transform: rotate(-1deg); }
+.stat .v { font-family: 'Bungee'; font-size: 76px; line-height: 0.9; color: var(--volt); }
+.stat .l { font-family: 'Space Mono'; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+.pull { break-inside: avoid; font-family: 'Archivo'; font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 27px; line-height: 1.05; margin: 8px 0 18px;
+  padding: 14px 0 14px; border-top: 6px solid var(--sec); border-bottom: 6px solid var(--sec); }
+.grid { margin: 24px 0 6px; }
+.grid h4 { font-family: 'Bungee'; font-weight: 400; font-size: 20px; margin: 0 0 10px; }
+.grid dl { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 22px; margin: 0; }
+.grid div { border-top: 2px solid var(--ink); padding: 7px 0 9px; break-inside: avoid; }
+.grid dt { font-family: 'Space Mono'; font-weight: 700; font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #4a4458; }
+.grid dd { margin: 2px 0 0; font-weight: 800; font-size: 15px; line-height: 1.2; }
+
+/* briefs */
+.briefs { columns: 2; column-gap: 34px; column-rule: 1.5px dashed rgba(10,10,15,0.5); }
+.brief { break-inside: avoid; padding: 0 0 22px; margin: 0 0 22px; border-bottom: 3px solid var(--ink); }
+.brief:last-child { border-bottom: none; }
+.brief h4 { font-family: 'Archivo'; font-weight: 900; font-size: 23px; line-height: 1.08; margin: 0 0 8px; letter-spacing: -0.005em; }
+.brief p { margin: 0 0 8px; font-size: 15.5px; }
+.brief figure { margin: 4px 6px 12px 0; }
+.brief figure img { width: 100%; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--sec); }
+.brief .stat { transform: none; margin: 2px 6px 12px 0; padding: 12px 14px 10px; }
+.brief .stat .v { font-size: 54px; }
+
+/* creator corner long form */
+.long { padding: 0 0 26px; margin: 0 0 26px; border-bottom: 3px solid var(--ink); }
+.long h4 { font-family: 'Bungee'; font-weight: 400; font-size: 27px; line-height: 0.98; margin: 0 0 12px; break-after: avoid; }
+.long .cols { columns: 2; column-gap: 34px; }
+.long .cols p { margin: 0 0 10px; font-size: 15.5px; }
+.long .meta { break-after: avoid; }
+.also { background: var(--ink); color: var(--paper); padding: 22px 26px 18px; box-shadow: 8px 8px 0 var(--volt); break-inside: avoid; margin-right: 8px; }
+.also h4 { font-family: 'Bungee'; font-weight: 400; color: var(--volt); font-size: 22px; margin: 0 0 10px; }
+.also ul { columns: 2; column-gap: 30px; margin: 0; padding: 0; list-style: none; }
+.also li { font-size: 14px; line-height: 1.4; padding: 6px 0 6px 20px; position: relative; break-inside: avoid; border-top: 1px dashed rgba(247,243,234,0.35); }
+.also li::before { content: "▸"; position: absolute; left: 0; color: var(--volt); }
+.also .chip { color: var(--ink); }
+
+/* back of book */
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 0 8px 40px 0; }
+.panel { padding: 22px 24px; break-inside: avoid; }
+.panel h3 { margin: 0 0 10px; font-size: 22px; }
+.panel.tip { background: var(--cyan); box-shadow: 8px 8px 0 var(--ink); transform: rotate(-0.6deg); }
+.panel.chat { background: var(--ink); color: var(--paper); box-shadow: 8px 8px 0 var(--pink); transform: rotate(0.6deg); }
+.panel .who { font-family: 'Space Mono'; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; margin-bottom: 8px; }
+.sides { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 10px; } .sides .slab { font-size: 14px; }
+.h-sec { font-size: 34px; margin: 0 0 8px; }
+.cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 40px; }
+.cal .d { background: #fff; border: 3px solid var(--ink); border-top: 12px solid var(--sec); padding: 9px 11px 11px; break-inside: avoid; }
+.cal .when { font-family: 'Bungee'; font-size: 21px; line-height: 1; }
+.cal .t { font-weight: 800; font-size: 14px; line-height: 1.2; margin: 6px 0 3px; }
+.cal .n { font-size: 12px; line-height: 1.3; color: #4a4458; }
+.corner { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 0 0 40px; }
+.box { border: 3px solid var(--ink); padding: 18px 20px; background: #fff; break-inside: avoid; }
+.box h3 { margin: 10px 0 8px; font-size: 20px; } .box p { margin: 0; font-size: 15px; }
+.box.newsroom { background: transparent; border-style: dashed; }
+.takes { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 18px 0 40px; }
+.tcard { margin: 0; background: #fff; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--cyan); padding: 16px 18px; break-inside: avoid; }
+.tcard blockquote { margin: 10px 0; font-size: 17px; font-weight: 600; line-height: 1.4; }
+.tcard .tfoot { display: flex; justify-content: space-between; font-size: 11px; }
+.index ol { columns: 2; column-gap: 34px; padding: 0; margin: 18px 0 0; list-style: none; }
+.index li { break-inside: avoid; font-size: 12.5px; line-height: 1.38; margin: 0 0 9px; display: grid; grid-template-columns: 34px 1fr; }
+.index .n { font-family: 'Space Mono'; font-weight: 700; color: var(--pink-deep); }
+.index .o { font-weight: 800; }
+.index .u { font-family: 'Space Mono'; font-size: 10px; color: #5b5568; word-break: break-all; }
+.policy { font-size: 12.5px; color: #4a4458; margin: 16px 0 0; }
+
+@media (max-width: 720px) {
+  .flow { padding: 30px 20px; }
+  .note-grid, .panels, .corner, .takes { grid-template-columns: 1fr; }
+  .lead h3 { font-size: 34px; } .fm h2 { font-size: 36px; }
+  .lead .cols, .briefs, .long .cols, .also ul, .index ol { columns: 1; }
+  .grid dl { grid-template-columns: 1fr 1fr; } .cal { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- print: the PDF edition ---------- */
+@page { size: 8.5in 11in; margin: 0.78in 0.72in 0.8in; background: #F7F3EA; }
+@page full { margin: 0; }
+
+@page p-front:left {
+  @left-middle { content: "INSERT COIN"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #ffffff; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 0.89in 0 0 0.085in; background: linear-gradient(#FF2E88, #FF2E88) no-repeat left 0.75in / 0.3in 1.9in; }
+  @top-left { content: "INSERT COIN"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-front:right {
+  @right-middle { content: "INSERT COIN"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #ffffff; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 0.89in 0.085in 0 0; background: linear-gradient(#FF2E88, #FF2E88) no-repeat right 0.75in / 0.3in 1.9in; }
+  @top-right { content: "INSERT COIN"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-leads:left {
+  @left-middle { content: "THE BIG ONES"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #ffffff; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 1.8399999999999999in 0 0 0.085in; background: linear-gradient(#FF2E88, #FF2E88) no-repeat left 1.7in / 0.3in 1.9in; }
+  @top-left { content: "THE BIG ONES"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-leads:right {
+  @right-middle { content: "THE BIG ONES"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #ffffff; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 1.8399999999999999in 0.085in 0 0; background: linear-gradient(#FF2E88, #FF2E88) no-repeat right 1.7in / 0.3in 1.9in; }
+  @top-right { content: "THE BIG ONES"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-roblox:left {
+  @left-middle { content: "ROBLOX"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 2.79in 0 0 0.085in; background: linear-gradient(#00C2FF, #00C2FF) no-repeat left 2.65in / 0.3in 1.9in; }
+  @top-left { content: "ROBLOX"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-roblox:right {
+  @right-middle { content: "ROBLOX"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 2.79in 0.085in 0 0; background: linear-gradient(#00C2FF, #00C2FF) no-repeat right 2.65in / 0.3in 1.9in; }
+  @top-right { content: "ROBLOX"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-pc:left {
+  @left-middle { content: "PC & STEAM"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 3.7399999999999998in 0 0 0.085in; background: linear-gradient(#FFE600, #FFE600) no-repeat left 3.5999999999999996in / 0.3in 1.9in; }
+  @top-left { content: "PC & STEAM"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-pc:right {
+  @right-middle { content: "PC & STEAM"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 3.7399999999999998in 0.085in 0 0; background: linear-gradient(#FFE600, #FFE600) no-repeat right 3.5999999999999996in / 0.3in 1.9in; }
+  @top-right { content: "PC & STEAM"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-console:left {
+  @left-middle { content: "CONSOLE & BEYOND"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #ffffff; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 4.6899999999999995in 0 0 0.085in; background: linear-gradient(#8B5CFF, #8B5CFF) no-repeat left 4.55in / 0.3in 1.9in; }
+  @top-left { content: "CONSOLE & BEYOND"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-console:right {
+  @right-middle { content: "CONSOLE & BEYOND"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #ffffff; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 4.6899999999999995in 0.085in 0 0; background: linear-gradient(#8B5CFF, #8B5CFF) no-repeat right 4.55in / 0.3in 1.9in; }
+  @top-right { content: "CONSOLE & BEYOND"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-esports:left {
+  @left-middle { content: "ESPORTS"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 5.64in 0 0 0.085in; background: linear-gradient(#FF7A1A, #FF7A1A) no-repeat left 5.5in / 0.3in 1.9in; }
+  @top-left { content: "ESPORTS"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-esports:right {
+  @right-middle { content: "ESPORTS"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 5.64in 0.085in 0 0; background: linear-gradient(#FF7A1A, #FF7A1A) no-repeat right 5.5in / 0.3in 1.9in; }
+  @top-right { content: "ESPORTS"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-biz:left {
+  @left-middle { content: "GAME BIZ"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 6.589999999999999in 0 0 0.085in; background: linear-gradient(#19C37D, #19C37D) no-repeat left 6.449999999999999in / 0.3in 1.9in; }
+  @top-left { content: "GAME BIZ"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-biz:right {
+  @right-middle { content: "GAME BIZ"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 6.589999999999999in 0.085in 0 0; background: linear-gradient(#19C37D, #19C37D) no-repeat right 6.449999999999999in / 0.3in 1.9in; }
+  @top-right { content: "GAME BIZ"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-creator:left {
+  @left-middle { content: "CREATOR CORNER"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #FFE600; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 7.539999999999999in 0 0 0.085in; background: linear-gradient(#0A0A0F, #0A0A0F) no-repeat left 7.3999999999999995in / 0.3in 1.9in; }
+  @top-left { content: "CREATOR CORNER"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-creator:right {
+  @right-middle { content: "CREATOR CORNER"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #FFE600; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 7.539999999999999in 0.085in 0 0; background: linear-gradient(#0A0A0F, #0A0A0F) no-repeat right 7.3999999999999995in / 0.3in 1.9in; }
+  @top-right { content: "CREATOR CORNER"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@page p-back:left {
+  @left-middle { content: "THE BACK PAGE"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: bottom; padding: 8.49in 0 0 0.085in; background: linear-gradient(#D9D2C2, #D9D2C2) no-repeat left 8.35in / 0.3in 1.9in; }
+  @top-left { content: "THE BACK PAGE"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-right { content: "BUTTON SMASHER MAG · #001"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+@page p-back:right {
+  @right-middle { content: "THE BACK PAGE"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.14em; color: #0A0A0F; writing-mode: vertical-rl; text-align: left; box-sizing: border-box; width: 100%; height: 100%; vertical-align: top; padding: 8.49in 0.085in 0 0; background: linear-gradient(#D9D2C2, #D9D2C2) no-repeat right 8.35in / 0.3in 1.9in; }
+  @top-right { content: "THE BACK PAGE"; font: 700 7.5pt 'Space Mono'; letter-spacing: 0.16em; color: #0A0A0F; vertical-align: bottom; padding-bottom: 0.22in; }
+  @top-left { content: "DEC 7–13, 2026"; font: 400 7.5pt 'Space Mono'; letter-spacing: 0.12em; color: #5b5568; vertical-align: bottom; padding-bottom: 0.22in; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 400 15pt 'Bungee'; color: #0A0A0F; vertical-align: top; padding-top: 0.2in; }
+}
+
+@media print {
+  html, body { background: #F7F3EA; }
+  body { font-size: 10.4pt; line-height: 1.5; }
+  .mag { max-width: none; background: none; }
+  .page { width: 8.5in; height: 11in; page: full; break-after: page; }
+  .cover { aspect-ratio: auto; }
+  .opener { min-height: 0; padding: 1.05in 0.8in 0.8in; }
+  .flow { padding: 0; }
+  .flow.s-front { page: p-front; }
+  .flow.s-leads { page: p-leads; }
+  .flow.s-roblox { page: p-roblox; }
+  .flow.s-pc { page: p-pc; }
+  .flow.s-console { page: p-console; }
+  .flow.s-esports { page: p-esports; }
+  .flow.s-biz { page: p-biz; }
+  .flow.s-creator { page: p-creator; }
+  .flow.s-back { page: p-back; }
+  
+  .fm h2 { font-size: 34pt; } .fm .ed { font-size: 11.5pt; }
+  .toc .t { font-size: 16.5pt; } .toc .k { font-size: 8.6pt; } .toc li { padding: 7pt 0; }
+  .legend { font-size: 9pt; }
+  .lead { break-before: page; padding: 0; border: none !important; }
+  .lead:first-child { break-before: auto; }
+  .lead + .lead { padding-top: 0; }
+  .flow > :first-child, .flow > :first-child > :first-child { margin-top: 0; }
+  
+  
+  .flow.s-leads p { line-height: 1.42; } .flow.s-leads .lead .cols p, .flow.s-leads .lead .why { font-size: 10.2pt; } .flow.s-leads .lead h3 { font-size: 36pt; }
+  .flow.s-leads .lead .dek { font-size: 14pt; margin-bottom: 12pt; } .flow.s-leads .stat .v { font-size: 56pt; } .flow.s-leads .pull { font-size: 20pt; }
+  .flow.s-leads figure img { max-height: 2.1in; } .flow.s-leads .lead figure.hero { margin-bottom: 14pt; }
+  .flow.s-leads .brief { padding-bottom: 9pt; margin-bottom: 9pt; } .flow.s-leads .long { padding-bottom: 10pt; margin-bottom: 10pt; }
+  .flow.s-leads .panels, .flow.s-leads .corner, .flow.s-leads .cal { margin-bottom: 0.2in; } .flow.s-leads .cal .d { padding: 5pt 8pt 6pt; } .flow.s-leads .panel { padding: 13px 18px; }
+  .flow.s-leads .index li { margin-bottom: 1.5pt; font-size: 7pt; } .flow.s-leads .grid div { padding: 4pt 0 5pt; } .flow.s-leads .grid { margin-top: 12pt; }
+  .flow.s-leads .panel h3 { font-size: 13pt; } .flow.s-leads .cal { margin-top: 6pt; gap: 7pt; } .flow.s-leads .cal .when { font-size: 12pt; } .flow.s-leads .cal .t { font-size: 9pt; margin: 3pt 0 2pt; } .flow.s-leads .cal .n { font-size: 8pt; } .flow.s-leads .h-sec { font-size: 20pt; margin-bottom: 2pt; }
+  
+  
+  .flow.s-creator p { line-height: 1.42; } .flow.s-creator .lead .cols p, .flow.s-creator .lead .why { font-size: 10.2pt; } .flow.s-creator .lead h3 { font-size: 36pt; }
+  .flow.s-creator .lead .dek { font-size: 14pt; margin-bottom: 12pt; } .flow.s-creator .stat .v { font-size: 56pt; } .flow.s-creator .pull { font-size: 20pt; }
+  .flow.s-creator figure img { max-height: 2.1in; } .flow.s-creator .lead figure.hero { margin-bottom: 14pt; }
+  .flow.s-creator .brief { padding-bottom: 9pt; margin-bottom: 9pt; } .flow.s-creator .long { padding-bottom: 10pt; margin-bottom: 10pt; }
+  .flow.s-creator .panels, .flow.s-creator .corner, .flow.s-creator .cal { margin-bottom: 0.2in; } .flow.s-creator .cal .d { padding: 5pt 8pt 6pt; } .flow.s-creator .panel { padding: 13px 18px; }
+  .flow.s-creator .index li { margin-bottom: 1.5pt; font-size: 7pt; } .flow.s-creator .grid div { padding: 4pt 0 5pt; } .flow.s-creator .grid { margin-top: 12pt; }
+  .flow.s-creator .panel h3 { font-size: 13pt; } .flow.s-creator .cal { margin-top: 6pt; gap: 7pt; } .flow.s-creator .cal .when { font-size: 12pt; } .flow.s-creator .cal .t { font-size: 9pt; margin: 3pt 0 2pt; } .flow.s-creator .cal .n { font-size: 8pt; } .flow.s-creator .h-sec { font-size: 20pt; margin-bottom: 2pt; }
+  .flow.s-creator .lead .cols p, .flow.s-creator .lead .why { font-size: 9.8pt; } .flow.s-creator .brief p, .flow.s-creator .long .cols p { font-size: 9.6pt; }
+  .flow.s-creator figure img { max-height: 1.8in; } .flow.s-creator .stat { padding: 10px 14px 9px; } .flow.s-creator .stat .v { font-size: 46pt; }
+  
+  .flow.s-back p { line-height: 1.42; } .flow.s-back .lead .cols p, .flow.s-back .lead .why { font-size: 10.2pt; } .flow.s-back .lead h3 { font-size: 36pt; }
+  .flow.s-back .lead .dek { font-size: 14pt; margin-bottom: 12pt; } .flow.s-back .stat .v { font-size: 56pt; } .flow.s-back .pull { font-size: 20pt; }
+  .flow.s-back figure img { max-height: 2.1in; } .flow.s-back .lead figure.hero { margin-bottom: 14pt; }
+  .flow.s-back .brief { padding-bottom: 9pt; margin-bottom: 9pt; } .flow.s-back .long { padding-bottom: 10pt; margin-bottom: 10pt; }
+  .flow.s-back .panels, .flow.s-back .corner, .flow.s-back .cal { margin-bottom: 0.2in; } .flow.s-back .cal .d { padding: 5pt 8pt 6pt; } .flow.s-back .panel { padding: 13px 18px; }
+  .flow.s-back .index li { margin-bottom: 1.5pt; font-size: 7pt; } .flow.s-back .grid div { padding: 4pt 0 5pt; } .flow.s-back .grid { margin-top: 12pt; }
+  .flow.s-back .panel h3 { font-size: 13pt; } .flow.s-back .cal { margin-top: 6pt; gap: 7pt; } .flow.s-back .cal .when { font-size: 12pt; } .flow.s-back .cal .t { font-size: 9pt; margin: 3pt 0 2pt; } .flow.s-back .cal .n { font-size: 8pt; } .flow.s-back .h-sec { font-size: 20pt; margin-bottom: 2pt; }
+  
+  
+  .lead h3 { font-size: 40pt; } .lead .dek { font-size: 15.5pt; }
+  .lead .cols p { font-size: 10.8pt; line-height: 1.5; } .lead .why { font-size: 10.8pt; }
+  .lead .cols { column-gap: 0.4in; }
+  figure img { max-height: 2.5in; } .lead figure.hero img { width: 100% !important; max-height: none; }
+  .lead .grid dl { grid-template-columns: repeat(4, 1fr); gap: 0 16px; } .grid { break-inside: avoid; }
+  .stat .v { font-size: 72pt; } .pull { font-size: 23pt; }
+  .brief .stat .v { font-size: 44pt; }
+  .grid dd { font-size: 10.4pt; } .grid dt { font-size: 7.4pt; }
+  .brief h4 { font-size: 15.5pt; } .brief p { font-size: 10pt; } .long .cols p { font-size: 10pt; }
+  .brief { padding-bottom: 13pt; margin-bottom: 13pt; }
+  .briefs { column-gap: 0.4in; }
+  .long h4 { font-size: 18pt; }
+  .long { padding-bottom: 15pt; margin-bottom: 15pt; }
+  .also li { font-size: 9.2pt; }
+  .h-sec { font-size: 24pt; }
+  .cal .when { font-size: 14pt; } .cal .t { font-size: 9.6pt; } .cal .n { font-size: 8.4pt; }
+  .panel h3 { font-size: 15pt; } .panels, .corner, .cal { margin-bottom: 0.32in; }
+  .index { break-before: page; } .index ol { columns: 3; column-gap: 0.25in; }
+  .index li { font-size: 7.2pt; margin-bottom: 2pt; line-height: 1.3; } .index .u { font-size: 5.6pt; line-height: 1.2; }
+  .corner { align-items: start; } .corner .box { padding: 11pt 13pt; } .cal { gap: 9pt; }
+  .index ol { margin-top: 8pt; } .policy { font-size: 7.6pt; }
+  .cover .scan { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="mag">
+
+<!-- FRONT COVER -->
+<header class="page cover front">
+  <div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="850 0 850 1100" preserveAspectRatio="xMidYMid slice"><defs>
+  <radialGradient id="ca-glow" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="1150">
+    <stop offset="0" stop-color="#FF2E88" stop-opacity=".95"/><stop offset=".3" stop-color="#C4115F" stop-opacity=".7"/>
+    <stop offset=".62" stop-color="#1A0B2E" stop-opacity=".95"/><stop offset="1" stop-color="#0E0619"/>
+  </radialGradient>
+  <pattern id="ca-dots" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+    <circle cx="11" cy="11" r="5.2" fill="#0A0A0F"/></pattern>
+  <pattern id="ca-dots2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+    <circle cx="8" cy="8" r="3.4" fill="#00C2FF"/></pattern>
+  <radialGradient id="ca-dotfade" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="900">
+    <stop offset=".18" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="ca-dotmask"><rect width="1700" height="1100" fill="url(#ca-dotfade)"/></mask>
+  <linearGradient id="ca-cornerfade" x1="0" y1="1" x2=".55" y2=".3"><stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="ca-cornermask"><rect width="1700" height="1100" fill="url(#ca-cornerfade)"/></mask>
+</defs><rect width="1700" height="1100" fill="#0E0619"/><rect width="1700" height="1100" fill="url(#ca-glow)"/><polygon points="1395,440 3789,608 3741,947" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3645,1276 3503,1587" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3318,1876 3094,2135" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 2836,2359 2548,2545" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 2237,2688 1908,2784" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 1570,2834 1227,2834" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 888,2786 559,2690" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 248,2548 -41,2363" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -300,2139 -524,1881" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -710,1593 -853,1282" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -949,953 -999,615" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -999,272 -951,-67" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -855,-396 -713,-707" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -528,-996 -304,-1255" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -46,-1479 242,-1665" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 553,-1808 882,-1904" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 1220,-1954 1563,-1954" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 1902,-1906 2231,-1810" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 2542,-1668 2831,-1483" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3090,-1259 3314,-1001" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3500,-713 3643,-402" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3739,-73 3789,265" fill="#ffffff" fill-opacity="0.055"/><rect width="1700" height="1100" fill="url(#ca-dots)" mask="url(#ca-dotmask)" opacity=".55"/><rect width="1700" height="1100" fill="url(#ca-dots2)" mask="url(#ca-cornermask)" opacity=".5"/><polygon points="1676.7,510.6 1557.7,525.1 1623.9,630.9 1508.6,586.2 1521.2,719.0 1434.1,604.4 1387.6,715.7 1355.9,614.5 1263.4,683.1 1297.6,561.1 1148.5,602.5 1255.7,497.5 1115.9,463.3 1253.1,420.3 1152.3,328.5 1292.5,355.5 1240.4,222.8 1345.6,296.7 1368.0,174.4 1425.9,287.2 1504.8,180.9 1493.4,326.1 1623.5,253.4 1553.8,373.2 1675.0,380.0 1562.3,449.2" fill="#00C2FF"/><polygon points="1646.7,486.6 1527.7,501.1 1593.9,606.9 1478.6,562.2 1491.2,695.0 1404.1,580.4 1357.6,691.7 1325.9,590.5 1233.4,659.1 1267.6,537.1 1118.5,578.5 1225.7,473.5 1085.9,439.3 1223.1,396.3 1122.3,304.5 1262.5,331.5 1210.4,198.8 1315.6,272.7 1338.0,150.4 1395.9,263.2 1474.8,156.9 1463.4,302.1 1593.5,229.4 1523.8,349.2 1645.0,356.0 1532.3,425.2" fill="#FF2E88"/><polygon points="1660.7,496.6 1541.7,511.1 1607.9,616.9 1492.6,572.2 1505.2,705.0 1418.1,590.4 1371.6,701.7 1339.9,600.5 1247.4,669.1 1281.6,547.1 1132.5,588.5 1239.7,483.5 1099.9,449.3 1237.1,406.3 1136.3,314.5 1276.5,341.5 1224.4,208.8 1329.6,282.7 1352.0,160.4 1409.9,273.2 1488.8,166.9 1477.4,312.1 1607.5,239.4 1537.8,359.2 1659.0,366.0 1546.3,435.2" fill="#FFE600" stroke="#0A0A0F" stroke-width="13" stroke-linejoin="round"/><polygon points="1560.8,502.8 1487.1,505.2 1517.4,575.4 1449.3,541.7 1441.6,611.8 1398.7,558.8 1356.1,629.4 1343.8,551.7 1277.0,588.2 1305.9,511.9 1228.3,515.5 1284.9,463.0 1221.6,430.6 1291.4,410.5 1247.9,351.4 1313.3,359.6 1303.3,284.3 1363.2,332.9 1389.0,260.7 1417.9,337.9 1471.9,287.1 1468.7,357.1 1543.1,336.5 1504.0,400.6 1579.6,417.5 1503.9,455.6" fill="#F7F3EA" fill-opacity=".9"/></svg></div>
+  <div class="masthead"><span class="w1">BUTTON</span><span class="w2">SMASHER</span><span class="tab slab volt">MAG</span></div>
+  <div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="850 0 850 1100" preserveAspectRatio="xMidYMid slice"><defs>
+  <radialGradient id="ca-glow" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="1150">
+    <stop offset="0" stop-color="#FF2E88" stop-opacity=".95"/><stop offset=".3" stop-color="#C4115F" stop-opacity=".7"/>
+    <stop offset=".62" stop-color="#1A0B2E" stop-opacity=".95"/><stop offset="1" stop-color="#0E0619"/>
+  </radialGradient>
+  <pattern id="ca-dots" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+    <circle cx="11" cy="11" r="5.2" fill="#0A0A0F"/></pattern>
+  <pattern id="ca-dots2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+    <circle cx="8" cy="8" r="3.4" fill="#00C2FF"/></pattern>
+  <radialGradient id="ca-dotfade" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="900">
+    <stop offset=".18" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="ca-dotmask"><rect width="1700" height="1100" fill="url(#ca-dotfade)"/></mask>
+  <linearGradient id="ca-cornerfade" x1="0" y1="1" x2=".55" y2=".3"><stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="ca-cornermask"><rect width="1700" height="1100" fill="url(#ca-cornerfade)"/></mask>
+</defs><g transform="translate(1401 484) scale(1.08)">
+  <ellipse cx="0" cy="34" rx="150" ry="74" fill="#0A0A0F"/>
+  <ellipse cx="0" cy="16" rx="140" ry="68" fill="#F7F3EA" stroke="#0A0A0F" stroke-width="9"/>
+  <ellipse cx="0" cy="6" rx="112" ry="50" fill="#0A0A0F" fill-opacity=".28"/>
+  <path d="M-108 12.8 L-108 -3.1999999999999957 A108 52 0 0 1 108 -3.1999999999999957 L108 12.8 A108 52 0 0 1 -108 12.8 Z" fill="#C4115F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="-3.1999999999999957" rx="108" ry="52" fill="#FF2E88" stroke="#0A0A0F" stroke-width="9"/>
+  <ellipse cx="-38" cy="-17.199999999999996" rx="38" ry="14" fill="#fff" fill-opacity=".75" transform="rotate(-8 -38 -17.199999999999996)"/>
+</g><path d="M1365 -337 A1289 1289 0 0 1 1429 262" fill="none" stroke="#F7F3EA" stroke-opacity="0.34" stroke-width="30" stroke-linecap="round"/><path d="M1252 -297 A1169 1169 0 0 1 1310 246" fill="none" stroke="#F7F3EA" stroke-opacity="0.26" stroke-width="18" stroke-linecap="round"/><path d="M1153 -261 A1064 1064 0 0 1 1205 233" fill="none" stroke="#F7F3EA" stroke-opacity="0.2" stroke-width="10" stroke-linecap="round"/><g opacity=".45" transform="translate(172 119) rotate(14.44)" stroke="none" stroke-width="11" stroke-linejoin="round">
+  <rect x="-40" y="-29" width="919.4068938379221" height="58" rx="29" fill="#0A0A0F"/>
+  <rect x="-28" y="-20" width="895.4068938379221" height="40" rx="20" fill="#0A0A0F" stroke="none"/>
+  
+  <path d="M869.4068938379221 -17 L1015.4068938379221 -29 L1015.4068938379221 29 L869.4068938379221 17 Z" fill="#0A0A0F"/>
+  <path d="M1009.4068938379221 -76 Q995.4068938379221 0 1009.4068938379221 76 L1271.406893837922 102 Q1295.406893837922 0 1271.406893837922 -102 Z" fill="#0A0A0F"/>
+  
+</g><g transform="translate(160 105) rotate(14.44)" stroke="none" stroke-width="11" stroke-linejoin="round">
+  <rect x="-40" y="-29" width="919.4068938379221" height="58" rx="29" fill="#00C2FF"/>
+  <rect x="-28" y="-20" width="895.4068938379221" height="40" rx="20" fill="#00C2FF" stroke="none"/>
+  
+  <path d="M869.4068938379221 -17 L1015.4068938379221 -29 L1015.4068938379221 29 L869.4068938379221 17 Z" fill="#00C2FF"/>
+  <path d="M1009.4068938379221 -76 Q995.4068938379221 0 1009.4068938379221 76 L1271.406893837922 102 Q1295.406893837922 0 1271.406893837922 -102 Z" fill="#00C2FF"/>
+  
+</g><g transform="translate(150 95) rotate(14.44)" stroke="#0A0A0F" stroke-width="11" stroke-linejoin="round">
+  <rect x="-40" y="-29" width="919.4068938379221" height="58" rx="29" fill="#0A0A0F"/>
+  <rect x="-28" y="-20" width="895.4068938379221" height="40" rx="20" fill="#2A1746" stroke="none"/>
+  <rect x="70" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="110" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="150" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="190" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="230" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/>
+  <path d="M869.4068938379221 -17 L1015.4068938379221 -29 L1015.4068938379221 29 L869.4068938379221 17 Z" fill="#D99A00"/>
+  <path d="M1009.4068938379221 -76 Q995.4068938379221 0 1009.4068938379221 76 L1271.406893837922 102 Q1295.406893837922 0 1271.406893837922 -102 Z" fill="#FFC81E"/>
+  <rect x="1085.406893837922" y="-43" width="124" height="13" rx="6.5" fill="#0A0A0F"/><rect x="1085.406893837922" y="-6.5" width="124" height="13" rx="6.5" fill="#0A0A0F"/><rect x="1085.406893837922" y="30" width="124" height="13" rx="6.5" fill="#0A0A0F"/><path d="M1043.406893837922 -70 L1255.406893837922 -86" stroke="#FFE98A" stroke-width="14" stroke-linecap="round"/><path d="M300 -14 L859.4068938379221 -14" stroke="#fff" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+</g><g transform="translate(880 345) rotate(-18)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-15.079999999999998 26,-30.159999999999997 52,-15.079999999999998 26,0" fill="#00C2FF"/><polygon points="0,-15.079999999999998 26,0 26,29.9 0,14.82" fill="#0090C0"/><polygon points="26,0 52,-15.079999999999998 52,14.82 26,29.9" fill="#006E96"/></g><g transform="translate(895 530) rotate(24)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-11.6 20,-23.2 40,-11.6 20,0" fill="#F7F3EA"/><polygon points="0,-11.6 20,0 20,23.0 0,11.4" fill="#D9D2C2"/><polygon points="20,0 40,-11.6 40,11.4 20,23.0" fill="#B9B19F"/></g><g transform="translate(1725 140) rotate(12)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-15.079999999999998 26,-30.159999999999997 52,-15.079999999999998 26,0" fill="#FFE600"/><polygon points="0,-15.079999999999998 26,0 26,29.9 0,14.82" fill="#E0B800"/><polygon points="26,0 52,-15.079999999999998 52,14.82 26,29.9" fill="#B89400"/></g><g transform="translate(1680 535) rotate(-10)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-13.919999999999998 24,-27.839999999999996 48,-13.919999999999998 24,0" fill="#FF2E88"/><polygon points="0,-13.919999999999998 24,0 24,27.599999999999998 0,13.68" fill="#C4115F"/><polygon points="24,0 48,-13.919999999999998 48,13.68 24,27.599999999999998" fill="#8E0C45"/></g><g transform="translate(785 560) rotate(40)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-10.44 18,-20.88 36,-10.44 18,0" fill="#00C2FF"/><polygon points="0,-10.44 18,0 18,20.7 0,10.26" fill="#0090C0"/><polygon points="18,0 36,-10.44 36,10.26 18,20.7" fill="#006E96"/></g><g transform="translate(495 400) rotate(15)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-12.76 22,-25.52 44,-12.76 22,0" fill="#F7F3EA"/><polygon points="0,-12.76 22,0 22,25.299999999999997 0,12.539999999999997" fill="#D9D2C2"/><polygon points="22,0 44,-12.76 44,12.539999999999997 22,25.299999999999997" fill="#B9B19F"/></g><g transform="translate(245 770) rotate(-22)" stroke="#0A0A0F" stroke-width="3.3" stroke-linejoin="round"><polygon points="0,-17.4 30,-34.8 60,-17.4 30,0" fill="#FFE600"/><polygon points="0,-17.4 30,0 30,34.5 0,17.1" fill="#E0B800"/><polygon points="30,0 60,-17.4 60,17.1 30,34.5" fill="#B89400"/></g><g transform="translate(635 860) rotate(8)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-9.28 16,-18.56 32,-9.28 16,0" fill="#FF2E88"/><polygon points="0,-9.28 16,0 16,18.4 0,9.12" fill="#C4115F"/><polygon points="16,0 32,-9.28 32,9.12 16,18.4" fill="#8E0C45"/></g><g transform="translate(75 260) rotate(30)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-10.44 18,-20.88 36,-10.44 18,0" fill="#00C2FF"/><polygon points="0,-10.44 18,0 18,20.7 0,10.26" fill="#0090C0"/><polygon points="18,0 36,-10.44 36,10.26 18,20.7" fill="#006E96"/></g><polygon points="1777.5,333.0 1757.8,330.5 1742.0,342.5 1744.5,322.8 1732.5,307.0 1752.2,309.5 1768.0,297.5 1765.5,317.2" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.6" stroke-linejoin="round"/><polygon points="1285.7,682.5 1268.9,683.4 1257.5,695.7 1256.6,678.9 1244.3,667.5 1261.1,666.6 1272.5,654.3 1273.4,671.1" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.1" stroke-linejoin="round"/><polygon points="714.3,115.2 699.2,117.3 689.8,129.3 687.7,114.2 675.7,104.8 690.8,102.7 700.2,90.7 702.3,105.8" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"/><polygon points="410.9,622.3 392.0,628.4 382.7,645.9 376.6,627.0 359.1,617.7 378.0,611.6 387.3,594.1 393.4,613.0" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.6" stroke-linejoin="round"/><polygon points="159.5,506.8 147.3,506.3 138.2,514.5 138.7,502.3 130.5,493.2 142.7,493.7 151.8,485.5 151.3,497.7" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"/></svg></div>
+  <div class="osd"><span>● REC CH 03</span><span>BS WEEKLY · ISSUE #001</span></div>
+  <div class="lines">
+    <div class="line s-leads"><span class="k">The Game Awards</span><span class="t">GTA VI takes eight</span></div><div class="line s-roblox"><span class="k">Cloud Play</span><span class="t">Your phone just watches</span></div><div class="line s-esports"><span class="k">CS2 Major</span><span class="t">FURIA win their first</span></div>
+  </div>
+  <div class="main">
+    <div class="kick slab pink">Cover story</div>
+    <h1><span>Riot</span><span>raids</span><span>Roblox</span></h1>
+    <div class="sub">League and TFT land on the platform. Free. With a giant spatula.</div>
+  </div>
+  <a class="qr" href="https://buttonsmashermedia.com"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="segno"><path class="qrline" stroke="#0a0a0f" d="M0 0.5h7m2 0h6m1 0h1m1 0h1m3 0h7m-29 1h1m5 0h1m2 0h2m2 0h1m2 0h1m2 0h2m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h2m1 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m6 0h1m1 0h2m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m5 0h2m6 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m2 0h4m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h1m3 0h2m1 0h2m1 0h1m-20 1h1m2 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h3m1 0h2m1 0h1m-24 1h3m1 0h2m1 0h3m3 0h1m1 0h1m1 0h1m1 0h7m-29 1h3m3 0h6m1 0h1m1 0h4m1 0h2m3 0h2m1 0h1m-29 1h4m13 0h1m3 0h1m2 0h2m1 0h2m-25 1h1m1 0h1m3 0h1m1 0h1m3 0h2m1 0h1m3 0h1m1 0h1m2 0h1m-26 1h2m2 0h2m5 0h5m3 0h1m1 0h1m1 0h3m-29 1h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h2m1 0h1m3 0h1m1 0h1m3 0h1m-28 1h1m1 0h1m1 0h1m3 0h1m3 0h2m1 0h4m2 0h2m1 0h1m2 0h1m-29 1h1m1 0h2m1 0h3m1 0h3m2 0h1m2 0h1m1 0h3m-22 1h2m1 0h2m5 0h2m1 0h1m2 0h3m3 0h4m2 0h1m-26 1h1m2 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m3 0h1m-27 1h2m1 0h1m1 0h1m2 0h3m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m-28 1h2m1 0h1m2 0h2m2 0h2m1 0h3m1 0h1m2 0h6m1 0h2m-21 1h1m1 0h2m1 0h1m1 0h6m3 0h1m1 0h1m1 0h1m-29 1h7m7 0h2m1 0h4m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m4 0h4m1 0h5m3 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h2m3 0h7m2 0h2m-29 1h1m1 0h3m1 0h1m5 0h2m3 0h2m4 0h1m2 0h2m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h2m1 0h4m3 0h1m1 0h2m-29 1h1m5 0h1m1 0h1m2 0h2m2 0h3m2 0h1m1 0h2m1 0h1m1 0h2m-29 1h7m4 0h2m3 0h2m2 0h1m3 0h1m2 0h1"/></svg><span>SCAN ME</span></a>
+  <div class="strip"><span>DEC 7–13, 2026</span><span>FACTS SOURCED · JOKES NOT</span><span>BUTTONSMASHERMEDIA.COM</span></div>
+  <div class="scan"></div>
+</header>
+
+<!-- FRONT MATTER -->
+<section class="flow fm s-front">
+  <div class="note-grid">
+    <div>
+      <span class="sec-tag">Editor's note</span>
+      <h2 class="display">Insert coin</h2>
+      <p class="ed">Welcome to issue one of Button Smasher Mag, the weekly print arm of a newsroom that runs on cold coffee and arcade buttons.</p><p class="ed">We will never beat your timeline to a headline, and we&#39;re not going to try. This is the wide shot: a week of games in one sitting, a few stories told properly, and every fact traced to a source at the back. The jokes are ours.</p>
+      <div class="sig">— Cyndy Castle <span>// Lead anchor, network founder</span></div>
+      <div class="follow"><span class="mono">WATCH DAILY</span>
+        <a href="https://www.tiktok.com/@buttonsmashermedia"><span class="slab pink">TikTok</span></a><a href="https://www.youtube.com/@buttonsmashermedia"><span class="slab cyan">YouTube</span></a><a href="https://www.instagram.com/buttonsmashermedia"><span class="slab volt">Instagram</span></a>
+        <span class="mono">@buttonsmashermedia</span>
+      </div>
+      <div class="legend">
+        <div class="lt">Tag key</div>
+        <dl>
+          <dt><span class="bug NEW">New</span></dt><dd>happened this week</dd>
+          <dt><span class="bug SOON">Soon</span></dt><dd>dated, not here yet</dd>
+          <dt><span class="bug FREE">Free</span></dt><dd>costs nothing right now</dd>
+          <dt><span class="bug TAKE">Take</span></dt><dd>facts plus a labelled opinion</dd>
+          <dt><span class="bug RUMOR">Rumor</span></dt><dd>unconfirmed, handle with care</dd>
+        </dl>
+      </div>
+    </div>
+    <nav>
+      <span class="sec-tag">In this issue</span>
+      <ol class="toc" style="margin-top:12px">
+        
+        <li class="s-leads"><a href="#sec-leads"><span class="t">The big ones</span><span class="k">Riot put League and TFT on Roblox, for free · GTA VI takes eight at The Game Awards · Cloud Play</span></a><span class="n">03 STORIES</span></li>
+        
+        <li class="s-roblox"><a href="#sec-roblox"><span class="t">Roblox</span><span class="k">Web Play · Spawn Effects arrive for Plus · Roblox restates the rules on launchers and mods</span></a><span class="n">05 STORIES</span></li>
+        
+        <li class="s-pc"><a href="#sec-pc"><span class="t">PC &amp; Steam</span><span class="k">Palworld&#39;s free weekend ends Monday morning · EXODUS has a free demo on PC and consoles · Steam Winter Sale starts Thursday</span></a><span class="n">05 STORIES</span></li>
+        
+        <li class="s-console"><a href="#sec-console"><span class="t">Console &amp; beyond</span><span class="k">The Witcher IV gets a trailer, a year and Lady Gaga · BioShock is back, twice · Pokémon Pokopia</span></a><span class="n">05 STORIES</span></li>
+        
+        <li class="s-esports"><a href="#sec-esports"><span class="t">Esports</span><span class="k">FURIA win the CS2 Major, their first · The One knocks Vitality out in two maps · The Game Awards&#39; esports picks</span></a><span class="n">03 STORIES</span></li>
+        
+        <li class="s-biz"><a href="#sec-biz"><span class="t">Game biz</span><span class="k">Tencent puts another €448 million into Ubisoft · Report</span></a><span class="n">02 STORIES</span></li>
+        
+        <li class="s-creator inkc"><a href="#sec-creator"><span class="t">Creator corner</span><span class="k">High-Fidelity Motion · Materials get clear coat and real occlusion · Roblox Archives</span></a><span class="n">06 STORIES</span></li>
+        
+        <li class="s-back"><a href="#sec-back"><span class="t">The back page</span><span class="k">Tips, dates, corrections and every source behind this issue.</span></a><span class="n"></span></li>
+        
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- THE BIG ONES -->
+
+<section class="page opener s-leads" id="sec-leads">
+  <div class="no">01</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>The big ones</h2>
+  <p class="kicker">The stories worth more than a headline this week.</p>
+  <ol><li>Riot put League and TFT on Roblox, for free</li><li>GTA VI takes eight at The Game Awards</li><li>Cloud Play: your phone just watches a video of the game</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>3 STORIES</span></div>
+</section>
+<section class="flow s-leads">
+  
+  <article class="lead" id="riot-roblox">
+    <div class="meta"><span class="bug NEW">NEW</span><span class="plat">ROBLOX</span><span class="date">Dec 9</span><span class="sec-tag">Cover story</span></div>
+    <h3 class="display">Riot put League and TFT on Roblox, for free</h3>
+    <p class="dek">Two Riot-made games launched on Roblox this week, built for the platform rather than ported to it.</p>
+    <div class="herorow"><figure class="hero"><img src="assets/riot_roblox.jpg" alt="Key art for Teamfight Tactics: Spatula Smackdown and League of Legends: Wreck the Nexus"><figcaption>IMAGE · Riot Games, official announcement art</figcaption></figure>
+      <aside><div class="stat"><div class="v">12</div><div class="l">Champions at launch in Wreck the Nexus</div></div><div class="pull">Built for Roblox, not ported to it.</div></aside></div>
+    <div class="cols">
+      <p>Riot Games now has two free-to-play games on Roblox: League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown. Roblox says both launched on Wednesday, December 9, on mobile, PC and consoles, and that Riot built them specifically for Roblox together with Twin Atlas, a Roblox studio.</p>
+      
+      
+      
+      <p>Wreck the Nexus launches with 12 playable Champions, including Jinx, Ahri, Garen and Yasuo. If neither team breaks through, the Nexus eventually floats to the middle of the map, which is one way to end a stalemate.</p>
+      
+      
+      
+      <p>Spatula Smackdown drops items entirely and keeps Augments. The carousel is the only shop, and every player gets a giant spatula to smack rivals away from the Champion they want. Yes, that is the cover.</p>
+      
+      
+      
+      
+      <div class="why"><b>Why it matters</b>One of the biggest names in PC gaming chose Roblox&#39;s audience over a port. Expect other publishers to watch how these two do.</div>
+      <div class="srcs"><a class="chip" href="https://about.roblox.com/newsroom/2026/12/new-riot-games-titles-now-available-on-roblox"><b>[1]</b> Roblox Newsroom</a><a class="chip" href="https://www.riotgames.com/en/news/league-tft-roblox-games"><b>[2]</b> Riot Games</a></div>
+    </div>
+    
+  </article>
+  
+  <article class="lead" id="game-awards">
+    <div class="meta"><span class="bug NEW">NEW</span><span class="plat">EVERYTHING</span><span class="date">Dec 10</span></div>
+    <h3 class="display">GTA VI takes eight at The Game Awards</h3>
+    <p class="dek">Rockstar&#39;s game won Game of the Year and most of the craft categories with it.</p>
+    <div class="herorow"><figure class="hero"><img src="assets/gta6.jpg" alt="Grand Theft Auto VI key art"><figcaption>IMAGE · Rockstar Games, official key art</figcaption></figure>
+      <aside><div class="stat"><div class="v">8</div><div class="l">awards for Grand Theft Auto VI</div></div></aside></div>
+    <div class="cols">
+      <p>The Game Awards 2026 was held on Thursday, December 10, and Grand Theft Auto VI was the night&#39;s story. It won Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action/Adventure and the fan-voted Player&#39;s Voice, and Manni L. Perez won Best Performance for the game. That is eight awards.</p>
+      
+      
+      
+      <p>The other Game of the Year nominees were 007 First Light, CONTROL Resonant, The Legend of Zelda: Ocarina of Time, Phantom Blade Zero and Resident Evil Requiem. Pokémon Pokopia took two categories, The Witcher IV was voted Most Anticipated Game, and iShowSpeed was named Content Creator of the Year.</p>
+      
+      
+      
+      
+      <div class="why"><b>Why it matters</b>A sweep this wide sets the bar every 2027 release gets measured against. The reveals from the show are spread through this issue.</div>
+      <div class="srcs"><a class="chip" href="https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"><b>[3]</b> Gematsu</a><a class="chip" href="https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"><b>[4]</b> Video Games Chronicle</a></div>
+    </div>
+    
+    <div class="grid"><h4>Who else won</h4><dl><div><dt>Best Independent Game</dt><dd>Mina the Hollower</dd></div><div><dt>Best RPG</dt><dd>The Blood of Dawnwalker</dd></div><div><dt>Best Action Game</dt><dd>Phantom Blade Zero</dd></div><div><dt>Best Family + Best Sim/Strategy</dt><dd>Pokémon Pokopia</dd></div><div><dt>Best Multiplayer + Games for Impact</dt><dd>Big Walk</dd></div><div><dt>Best Ongoing Game</dt><dd>The Witcher 3: Wild Hunt</dd></div><div><dt>Best Fighting</dt><dd>MARVEL Tokon: Fighting Souls</dd></div><div><dt>Most Anticipated</dt><dd>The Witcher IV</dd></div></dl></div>
+    
+  </article>
+  
+  <article class="lead" id="cloud-play">
+    <div class="meta"><span class="bug TAKE">TAKE</span><span class="plat">ROBLOX</span><span class="date">Dec 10</span></div>
+    <h3 class="display">Cloud Play: your phone just watches a video of the game</h3>
+    <p class="dek">Roblox now streams some games from its own servers to supported Android phones.</p>
+    <div class="rule"></div>
+    <div class="cols">
+      <p>Roblox announced Cloud Play on December 10. The game runs on a Roblox server and your device receives a video stream, while your taps travel up to the server. For now it may be offered to Roblox Plus subscribers in the United States and Canada on supported Android devices with a fast, stable connection.</p>
+      
+      <figure><img src="assets/cloudplay_dialog.jpg" alt="The Play with Cloud Play dialog in the Roblox app"><figcaption>IMAGE · Roblox, official DevForum announcement</figcaption></figure>
+      
+      <p>You can&#39;t switch it on or request it, eligible players won&#39;t see the option every time, and it isn&#39;t on iPhone, iPad, computers, consoles or VR headsets yet. Roblox says availability is subject to change.</p>
+      
+      
+      <div class="pull">Real gaming, or Netflix with a controller?</div>
+      <p>The pitch is simple: a cheap phone no longer has to be good enough to run the game, only good enough to play a video. Stadia made the same bet and shut down. GeForce Now made it and is still going.</p>
+      
+      
+      
+      
+      <div class="why"><b>Why it matters</b>Streaming is how low-end phones get high-end games, and Roblox&#39;s audience skews toward exactly those phones.</div>
+      <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467"><b>[5]</b> Roblox DevForum</a><a class="chip" href="https://en.help.roblox.com/hc/en-us/articles/56518775783444-Play-Roblox-with-Cloud-Play"><b>[6]</b> Roblox Help Center</a></div>
+    </div>
+    
+  </article>
+  
+</section>
+
+<!-- SECTIONS -->
+
+
+<section class="page opener s-roblox dark-ink" id="sec-roblox">
+  <div class="no">02</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>Roblox</h2>
+  <p class="kicker">The platform, the games on it, and the rules that changed this week.</p>
+  <ol><li>Web Play: Roblox in Chrome, no app</li><li>Spawn Effects arrive for Plus</li><li>Roblox restates the rules on launchers and mods</li><li>Following friends into reserved servers</li><li>Holiday events: who&#39;s running what</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>5 STORIES</span></div>
+</section>
+<section class="flow s-roblox">
+  
+  <div class="briefs">
+    
+    <article class="brief">
+      <div class="meta"><span class="bug BETA">BETA</span><span class="date">Dec 11</span></div>
+      <h4>Web Play: Roblox in Chrome, no app</h4>
+      <figure><img src="assets/webplay.jpg" alt="A Roblox experience page with the Play in browser button"><figcaption>IMAGE · Roblox, official DevForum announcement</figcaption></figure>
+      
+      <p>Roblox Web Play is rolling out as a public beta. You can start a game from its page on roblox.com in Chrome without installing anything. Roblox lists minimum specs, voice and party chat aren&#39;t in the browser yet, and iPhone isn&#39;t supported.</p>
+      <div class="why">Fewer steps between a shared link and a play session.</div>
+      <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667"><b>[7]</b> Roblox DevForum</a><a class="chip" href="https://about.roblox.com/newsroom/2026/12/how-roblox-made-it-possible-to-load-games-in-browser"><b>[8]</b> Roblox Newsroom</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 9</span></div>
+      <h4>Spawn Effects arrive for Plus</h4>
+      <figure><img src="assets/spawn_effects.jpg" alt="The Spawn Effects picker in the Roblox avatar editor"><figcaption>IMAGE · Roblox, official DevForum announcement</figcaption></figure>
+      
+      <p>Roblox Plus subscribers can now equip Spawn Effects, short animations that play when an avatar enters or respawns in a game. Three launch with it: Sunring, Violet Vortex and Rising Phoenix. They are on by default in every game, and creators can switch them off in Avatar Settings. Roblox says creator-made effects are planned, with no date.</p>
+      
+      <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/introducing-spawn-effects/5022561/1"><b>[9]</b> Roblox DevForum</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 11</span></div>
+      <h4>Roblox restates the rules on launchers and mods</h4>
+      
+      
+      <p>A new Roblox post spells out what third-party apps can&#39;t do: modify the client or its files, replace in-app assets such as fonts and cursors, run multiple game instances, automate gameplay, block updates or telemetry, or ship an alternative client. Roblox says it will actively seek to block distribution of alternative clients. The post names no specific tools.</p>
+      <div class="why">If you use a custom launcher, read the allowed list before your next update.</div>
+      <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773"><b>[10]</b> Roblox DevForum</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">From Dec 14</span></div>
+      <h4>Following friends into reserved servers</h4>
+      
+      
+      <p>From December 14, creators can opt their places into a beta that lets players join friends who are inside reserved servers, the private instances many lobby-based games use for matches.</p>
+      
+      <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081/1"><b>[11]</b> Roblox DevForum</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug LIVE">LIVE</span><span class="date">Dec 12 – Jan 9</span></div>
+      <h4>Holiday events: who&#39;s running what</h4>
+      
+      
+      <p>The winter events are stacking up. Fisch&#39;s Fischmas runs December 12 to January 9 with a North Pole area. Dress To Impress started its Winter Update on December 12. 99 Nights in the Forest began weekly Christmas updates the same day. Welcome to Bloxburg&#39;s Christmas event runs to December 29, and Brookhaven RP&#39;s Winter Festival, with a ski mountain and ice rink, is listed for December 18 to January 1. Dates are from each game&#39;s Roblox event page as compiled on December 4 and 5, and they can move.</p>
+      
+      <div class="srcs"><a class="chip" href="https://endgametools.com/en/roblox/news/roblox-christmas-2026"><b>[12]</b> Endgame Tools</a></div>
+    </article>
+    
+  </div>
+  
+</section>
+
+
+<section class="page opener s-pc dark-ink" id="sec-pc">
+  <div class="no">03</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>PC &amp; Steam</h2>
+  <p class="kicker">Free weekends, demos, launches and the sale your wallet is dreading.</p>
+  <ol><li>Palworld&#39;s free weekend ends Monday morning</li><li>EXODUS has a free demo on PC and consoles</li><li>Steam Winter Sale starts Thursday</li><li>Path of Exile 2 hits 1.0, goes free and breaks its record</li><li>Dated at the show: Metro, Humankind, Windblown</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>5 STORIES</span></div>
+</section>
+<section class="flow s-pc">
+  
+  <div class="briefs">
+    
+    <article class="brief">
+      <div class="meta"><span class="bug FREE">FREE</span><span class="date">Ends Dec 14</span></div>
+      <h4>Palworld&#39;s free weekend ends Monday morning</h4>
+      <figure><img src="assets/palworld.jpg" alt="Palworld screenshot"><figcaption>IMAGE · Pocketpair, Steam store page</figcaption></figure>
+      
+      <p>Palworld&#39;s Steam Free Weekend ends Monday, December 14 at 10 AM Pacific, and your save carries over if you buy. It is 30% off until December 17, and Pocketpair&#39;s v1.1 Side by Side update lands December 15.</p>
+      
+      <div class="srcs"><a class="chip" href="https://store.steampowered.com/news/app/1623730/view/1851729137115638"><b>[13]</b> Pocketpair on Steam</a><a class="chip" href="https://store.steampowered.com/news/app/1623730/view/1851095567575831"><b>[14]</b> Pocketpair on Steam</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug FREE">FREE</span><span class="date">Dec 10</span></div>
+      <h4>EXODUS has a free demo on PC and consoles</h4>
+      <figure><img src="assets/exodus_1.jpg" alt="EXODUS screenshot"><figcaption>IMAGE · Archetype Entertainment / Wizards of the Coast, Steam store page</figcaption></figure>
+      
+      <p>The EXODUS demo is free on PC (Steam, Epic Games Store and Microsoft Store), PlayStation 5 and Xbox Series X|S. The full game launches April 7, 2027. On Steam in the US the Standard Edition was listed at $69.99 and the Digital Deluxe Edition at $79.99 when we checked on December 10. It is developed by Archetype Entertainment, published by Wizards of the Coast, and rated 17+ on Steam.</p>
+      <div class="why">A demo four months before launch is a confidence move. Try before you pre-order.</div>
+      <div class="srcs"><a class="chip" href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116997"><b>[15]</b> EXODUS team on Steam</a><a class="chip" href="https://store.steampowered.com/app/3230960/EXODUS/"><b>[16]</b> Steam</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">Dec 17 – Jan 4</span></div>
+      <h4>Steam Winter Sale starts Thursday</h4>
+      
+      
+      <p>Valve&#39;s Winter Sale runs December 17 to January 4. Final voting for the Steam Awards opens with it: 14 categories for the awards&#39; 10th anniversary, including a Hall of Fame category where past Game of the Year winners compete.</p>
+      
+      <div class="srcs"><a class="chip" href="https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"><b>[17]</b> Steamworks (Valve)</a><a class="chip" href="https://store.steampowered.com/steamawards"><b>[18]</b> Steam (Valve)</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 11</span></div>
+      <h4>Path of Exile 2 hits 1.0, goes free and breaks its record</h4>
+      <figure><img src="assets/poe2.jpg" alt="Path of Exile 2 screenshot"><figcaption>IMAGE · Grinding Gear Games, Steam store page</figcaption></figure>
+      
+      <p>Path of Exile 2 left paid early access on December 11 and launched 1.0 as a free-to-play game. A day later it peaked at about 629,000 concurrent players on Steam, according to Steam Charts, passing the 578,569 it drew when early access opened in 2024. Grinding Gear Games&#39; Jonathan Rogers had said ahead of launch that the studio would love to pass 1 million, so that target is still out there.</p>
+      
+      <div class="srcs"><a class="chip" href="https://steamcharts.com/app/2694490"><b>[19]</b> Steam Charts</a><a class="chip" href="https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/"><b>[20]</b> Wccftech</a><a class="chip" href="https://gameinformer.com/gamescom-2026/2026/08/25/path-of-exile-2-launches-in-10-this-december"><b>[21]</b> Game Informer</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">2027</span></div>
+      <h4>Dated at the show: Metro, Humankind, Windblown</h4>
+      <figure><img src="assets/metro2039.jpg" alt="METRO 2039 screenshot"><figcaption>IMAGE · METRO 2039: 4A Games / Deep Silver, Steam store page</figcaption></figure>
+      
+      <p>Three PC-leaning dates came out of The Game Awards: Metro 2039 from 4A Games on February 4, Motion Twin&#39;s Windblown leaving early access on March 4, and Amplitude&#39;s Humankind II on March 16. Monster Hunter Wilds also has an open beta for its Ascendance expansion running December 10 to 14.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"><b>[22]</b> GameSpot</a></div>
+    </article>
+    
+  </div>
+  
+</section>
+
+
+<section class="page opener s-console" id="sec-console">
+  <div class="no">04</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>Console &amp; beyond</h2>
+  <p class="kicker">Nintendo, PlayStation, Xbox and everything announced on a very long Thursday night.</p>
+  <ol><li>The Witcher IV gets a trailer, a year and Lady Gaga</li><li>BioShock is back, twice</li><li>Pokémon Pokopia: Dazzling Decorations is out</li><li>The Simpsons: Hit &amp; Run is being remade</li><li>Date drops: the rest of the reveal pile</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>5 STORIES</span></div>
+</section>
+<section class="flow s-console">
+  
+  <div class="briefs">
+    
+    <article class="brief">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">2028</span></div>
+      <h4>The Witcher IV gets a trailer, a year and Lady Gaga</h4>
+      <figure><img src="assets/witcher4.jpg" alt="The Witcher IV screenshot"><figcaption>IMAGE · CD PROJEKT RED, Steam store page</figcaption></figure>
+      
+      <p>CD Projekt Red showed a new trailer for The Witcher IV at The Game Awards with a 2028 window, and the trailer revealed Lady Gaga as one of the game&#39;s stars. Voters had already named it Most Anticipated Game.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"><b>[4]</b> Video Games Chronicle</a><a class="chip" href="https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"><b>[22]</b> GameSpot</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 10</span></div>
+      <h4>BioShock is back, twice</h4>
+      
+      
+      <p>Two BioShock projects were announced on the same night: a new game, BioShock: Memento Mori, and a remake of the original from Certain Affinity that is targeting early 2028.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"><b>[22]</b> GameSpot</a><a class="chip" href="https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"><b>[4]</b> Video Games Chronicle</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 9</span></div>
+      <h4>Pokémon Pokopia: Dazzling Decorations is out</h4>
+      
+      
+      <p>Part 2 of Pokopia&#39;s Expansion Pass launched December 9 with new accessories for your Pokémon friends, new furniture and more Pokémon to meet. There is no new town this time. It needs the free version 3.0.0 update. A day later the game won Best Family and Best Sim/Strategy at The Game Awards.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gematsu.com/2026/11/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-launches-december-9"><b>[23]</b> Gematsu</a><a class="chip" href="https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"><b>[3]</b> Gematsu</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">Summer 2027</span></div>
+      <h4>The Simpsons: Hit &amp; Run is being remade</h4>
+      <figure><img src="assets/simpsons_hit_run.jpg" alt="The Simpsons: Hit &amp; Run remake screenshot"><figcaption>IMAGE · Activision, Steam store page</figcaption></figure>
+      
+      <p>A remake of The Simpsons: Hit &amp; Run from Beenox and Activision was announced at The Game Awards, with a summer 2027 window. A Star Wars: Knights of the Old Republic remake was also shown, now at Saber Interactive, with no date.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"><b>[22]</b> GameSpot</a><a class="chip" href="https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"><b>[4]</b> Video Games Chronicle</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">2027</span></div>
+      <h4>Date drops: the rest of the reveal pile</h4>
+      
+      
+      <p>Also dated on the night: Marvel Rivals adds Doctor Doom on January 8, Forza Horizon 6&#39;s Racer&#39;s Paradise arrives January 21, The Duskbloods lands on Switch 2 on March 18, Spyro: A Realm Beyond on April 2, Injustice 3 on April 27, Lords of the Fallen II on April 29 and Back 4 Blood 2 on May 27. Persona 6 and Hazelight&#39;s It Takes Another Two were shown without dates.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"><b>[22]</b> GameSpot</a></div>
+    </article>
+    
+  </div>
+  
+</section>
+
+
+<section class="page opener s-esports dark-ink" id="sec-esports">
+  <div class="no">05</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>Esports</h2>
+  <p class="kicker">Results, upsets and who&#39;s playing for the big cheque.</p>
+  <ol><li>FURIA win the CS2 Major, their first</li><li>The One knocks Vitality out in two maps</li><li>The Game Awards&#39; esports picks</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>3 STORIES</span></div>
+</section>
+<section class="flow s-esports">
+  
+  <div class="briefs">
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 13</span></div>
+      <h4>FURIA win the CS2 Major, their first</h4>
+      
+      
+      <p>FURIA beat NAVI 3–1 in the PGL Major Singapore grand final on Sunday, December 13, taking $500,000 and the organisation&#39;s first Major title. It is a third Major for captain Gabriel &#34;FalleN&#34; Toledo, ten years after his last two in 2016. NAVI finished second for $170,000. FURIA reached the final by beating The One 2–0, and NAVI by beating G2 2–0.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gosugamers.net/counterstrike/news/79608-furia-defeat-navi-to-win-the-cs2-singapore-major"><b>[24]</b> GosuGamers</a><a class="chip" href="https://www.dust2.in/news/80972/furia-wins-pgl-singapore-major-2026"><b>[25]</b> Dust2.in</a><a class="chip" href="https://esports.gg/news/counter-strike-2/playoffs-cs2-singapore-major-2026-results/"><b>[26]</b> esports.gg</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 11</span></div>
+      <h4>The One knocks Vitality out in two maps</h4>
+      
+      
+      <p>The upset of the playoffs came in the quarterfinals, where The One beat Team Vitality 2–0. The One&#39;s run ended in the semifinals, and G2 beat them 2–1 in the third-place match.</p>
+      
+      <div class="srcs"><a class="chip" href="https://esports.gg/news/counter-strike-2/playoffs-cs2-singapore-major-2026-results/"><b>[26]</b> esports.gg</a><a class="chip" href="https://www.dust2.in/news/80972/furia-wins-pgl-singapore-major-2026"><b>[25]</b> Dust2.in</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 10</span></div>
+      <h4>The Game Awards&#39; esports picks</h4>
+      
+      
+      <p>At The Game Awards, Yatoro of Team Spirit was named Best Esports Athlete, Team Vitality won Best Esports Team for Counter-Strike 2, and League of Legends won Best Esports Game.</p>
+      
+      <div class="srcs"><a class="chip" href="https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"><b>[3]</b> Gematsu</a></div>
+    </article>
+    
+  </div>
+  
+</section>
+
+
+<section class="page opener s-biz dark-ink" id="sec-biz">
+  <div class="no">06</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>Game biz</h2>
+  <p class="kicker">The money behind the games, minus the jargon.</p>
+  <ol><li>Tencent puts another €448 million into Ubisoft</li><li>Report: 203 studios closed in five years</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>2 STORIES</span></div>
+</section>
+<section class="flow s-biz">
+  
+  <div class="briefs">
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 10</span></div>
+      <h4>Tencent puts another €448 million into Ubisoft</h4>
+      
+      <div class="stat"><div class="v">€448M</div><div class="l">new Tencent investment in Ubisoft</div></div>
+      <p>Ubisoft signed a binding agreement for Tencent to invest €448 million, roughly $487 million. Ubisoft says the aim is to strengthen its liquidity and deal with upcoming debt. The money raises Tencent&#39;s share capital and voting rights in Vantage Studios, the unit that manages Assassin&#39;s Creed, Far Cry and Rainbow Six. It is separate from the $1.25 billion Tencent put into Vantage last year.</p>
+      <div class="why">Ubisoft&#39;s biggest series now sit in a unit where Tencent&#39;s voice keeps getting louder.</div>
+      <div class="srcs"><a class="chip" href="https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million"><b>[27]</b> Game Developer</a></div>
+    </article>
+    
+    <article class="brief">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 7</span></div>
+      <h4>Report: 203 studios closed in five years</h4>
+      
+      <div class="stat"><div class="v">203</div><div class="l">studio closures counted, 2022–2026</div></div>
+      <p>A report from games-industry researcher Amir Satvat counts 203 studio closures between 2022 and 2026, against 58 in the five years before, and 14,666 gaming jobs lost in 2026 alone. The closed studios had been running for 11 years on average. The figures are one researcher&#39;s count, reported by MP1st, and the 2026 number is year-to-date.</p>
+      
+      <div class="srcs"><a class="chip" href="https://mp1st.com/news/200-game-studios-closed-14666-job-cuts-2026"><b>[28]</b> MP1st</a></div>
+    </article>
+    
+  </div>
+  
+</section>
+
+
+<section class="page opener s-creator dark-ink" id="sec-creator">
+  <div class="no">07</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>Creator corner</h2>
+  <p class="kicker">For the people who make the games. Everything here is from Roblox&#39;s own posts for December 7 to 11.</p>
+  <ol><li>High-Fidelity Motion: a new default-quality movement set</li><li>Materials get clear coat and real occlusion</li><li>Roblox Archives: the .rbx file is coming</li><li>Observability: read a real player&#39;s session</li><li>Free-form creation games are now 16+</li><li>Two January deadlines for your code</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>6 STORIES</span></div>
+</section>
+<section class="flow s-creator">
+  
+    
+    <article class="long">
+      <div class="meta"><span class="bug BETA">BETA</span><span class="date">Dec 8</span></div>
+      <h4>High-Fidelity Motion: a new default-quality movement set</h4>
+      <div class="cols">
+        <figure><img src="assets/hf_motion.jpg" alt="Two default characters showing the new movement set in Studio"><figcaption>IMAGE · Roblox, official DevForum announcement</figcaption></figure>
+        <p>The headline Studio beta of the week is an opt-in movement style for default characters, shipped inside the Character Controller Library. It brings more than 150 new animation clips: walk, run and sprint in every direction with dedicated starts and stops, crouching, strafing, directional jumps, and soft and hard landings.</p><p>Two pieces of tech sit under it. Motion Matching searches the animation set every frame and picks the best clip for the character&#39;s pose, velocity and input, so adding clips improves movement without rewriting state logic. Root Motion lets the animation drive how far the character travels, which keeps feet planted.</p><p>To try it, enable the AvatarAbilities Character Controller Library beta, then set Motion System to High-Fidelity under Avatar Settings. It needs Workspace.UseFixedSimulation and the Input Action System turned on. The limits are real: no climbing or swimming yet, no animation overrides, and non-default speeds don&#39;t look right. Classic Movement stays, and published games don&#39;t change.</p>
+        <div class="why"><b>So what</b>All CCL animation, Classic included, now runs on Animation Graphs instead of the old Animate script. That is the bigger long-term change.</div>
+        <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799"><b>[29]</b> Roblox DevForum</a></div>
+      </div>
+    </article>
+    
+    <article class="long">
+      <div class="meta"><span class="bug BETA">BETA</span><span class="date">Dec 11</span></div>
+      <h4>Materials get clear coat and real occlusion</h4>
+      <div class="cols">
+        <figure><img src="assets/materials_coat.jpg" alt="A car in Studio showing the new clear coat material controls"><figcaption>IMAGE · Roblox, official DevForum announcement</figcaption></figure>
+        <p>An early access program adds three groups of properties to SurfaceAppearance. Surface controls (Roughness, Metalness, their Scale multipliers and SpecularWeight) let you tune a material without touching the textures. Coat adds a glossy top layer with its own weight, roughness, tint and a darkening control that works like varnish, and it needs no extra maps.</p><p>Occlusion finally gets its own slot. OcclusionMapContent reads the red channel of an AO map and only affects indirect light, so sunlight and local lights stay clean. MicroOcclusionStrength derives fine contact shadow from your normal map. glTF imports map KHR_materials_clearcoat and the occlusion texture across automatically.</p><p>The catches: coat renders on Windows and Mac at higher quality levels, occlusion is desktop-only at medium and above, and unsupported devices simply skip the feature. Places edited in the program can&#39;t be opened by anyone outside it and can&#39;t use Team Create or Save to Roblox, so test in a copy.</p>
+        <div class="why"><b>So what</b>Baked AO as its own input means you can stop multiplying it into albedo. Roblox says MaterialVariant, terrain and PBR decals are next.</div>
+        <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583"><b>[30]</b> Roblox DevForum</a></div>
+      </div>
+    </article>
+    
+    <article class="long">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">Mid-January</span></div>
+      <h4>Roblox Archives: the .rbx file is coming</h4>
+      <div class="cols">
+        
+        <p>Roblox introduced a new file format for places and models. An archive stores scripts and other resources separately from instance data while still packaging everything in one file, and it is built on ZIP and JSON Lines, so ordinary libraries can read it.</p><p>Early access today covers local place saves in Studio. Cloud saves switch to archives by default in mid-January, and model support follows in January and February. The existing .rbxl and .rbxm formats keep working.</p>
+        <div class="why"><b>So what</b>If you run tools that download or parse place files, Roblox says they should support the new format before the mid-January switch.</div>
+        <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517"><b>[31]</b> Roblox DevForum</a></div>
+      </div>
+    </article>
+    
+    <article class="long">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 7</span></div>
+      <h4>Observability: read a real player&#39;s session</h4>
+      <div class="cols">
+        <figure><img src="assets/observability.jpg" alt="The Session browser in Creator Hub"><figcaption>IMAGE · Roblox, official DevForum announcement</figcaption></figure>
+        <p>Creator Hub has a new Monitoring area. The Sessions page lets you browse real play sessions and open the client logs for each one, alongside place version, device, minimum FPS and peak memory. You can filter by device memory, FPS, place version, custom events and session length, then jump to the matching server logs.</p><p>Server Management moved in next to it, and new Open Cloud APIs expose the same client and server logs and a session query endpoint for your own dashboards. Roblox says Microprofiler and scene-analysis capture from production are planned for early 2027.</p>
+        <div class="why"><b>So what</b>&#34;It only breaks on 4 GB Android phones&#34; becomes a filter instead of a guess.</div>
+        <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158"><b>[32]</b> Roblox DevForum</a></div>
+      </div>
+    </article>
+    
+    <article class="long">
+      <div class="meta"><span class="bug NEW">NEW</span><span class="date">Dec 7–11</span></div>
+      <h4>Free-form creation games are now 16+</h4>
+      <div class="cols">
+        
+        <p>A policy adjustment restricts games that let players publish free-form creations to players aged 16 and up. Creators have to disclose the feature in their content questionnaire or remove it.</p><p>In the same batch, Roblox reminded creators that non-compliant icons and thumbnails get replaced with defaults, and that games showing a default thumbnail aren&#39;t eligible for homepage recommendations.</p>
+        <div class="why"><b>So what</b>If your game has a build-and-share mode, check the questionnaire now. Losing under-16 players by surprise is an expensive way to find out.</div>
+        <div class="srcs"><a class="chip" href="https://create.roblox.com/docs/production/promotion/content-ratings#free-form-user-creation"><b>[33]</b> Roblox Creator Docs</a><a class="chip" href="https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988"><b>[34]</b> Roblox DevForum</a></div>
+      </div>
+    </article>
+    
+    <article class="long">
+      <div class="meta"><span class="bug SOON">SOON</span><span class="date">Jan 12 + Jan 21</span></div>
+      <h4>Two January deadlines for your code</h4>
+      <div class="cols">
+        
+        <p>On January 12, 2027, phase 3 of Workspace.RejectCharacterDeletions begins: the setting is switched on for everyone with no option to disable it. On the same date, cookie-authenticated game pass web responses stop returning creator data.</p><p>On January 21, GetProductInfoAsync stops filling in ProductId for assets and game passes. Developer Products are not affected.</p>
+        <div class="why"><b>So what</b>Search your shop and character-cleanup code for both before the holidays, not after.</div>
+        <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/action-required-workspacerejectcharacterdeletions/2196175"><b>[35]</b> Roblox DevForum</a><a class="chip" href="https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794"><b>[36]</b> Roblox DevForum</a></div>
+      </div>
+    </article>
+    
+    
+    <aside class="also"><h4>Also shipped</h4><ul><li>Grab, throw and use objects with the Character Controller Library (Studio beta).</li><li>Draft Status: review warnings on Studio-uploaded assets and fix minor issues before publishing (Studio beta).</li><li>UIBlur: native backdrop blur behind GuiObjects in three strengths (Studio beta).</li><li>UI Particles: ParticleEmitter2D is fully released.</li><li>Require-by-string aliases such as @Packages and @Shared, defined in a .config ModuleScript.</li><li>Atmosphere.StartDistance lets fog begin away from the camera.</li><li>Open Cloud Memory Stores: Hash Map, for reading and writing live game state from outside a server.</li><li>Badges: batch checks of 100, awarded dates, rarity stats and new Open Cloud endpoints.</li><li>Audio debugging: viewport visualizations and an Audio Activity Monitor in Studio.</li><li>Motion controls (tilt-to-steer, gyro aiming) through the Input Action System, by application.</li><li>2027 Roblox Incubator for 18+ games: applications stay open past the original deadline.</li></ul>
+      <div class="srcs"><a class="chip" href="https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988"><b>[34]</b> Roblox DevForum</a></div></aside>
+    
+  
+</section>
+
+
+<!-- THE BACK PAGE -->
+
+<section class="page opener s-back dark-ink" id="sec-back">
+  <div class="no">08</div>
+  <div class="eyebrow">Button Smasher Mag · #001</div>
+  <h2>The back page</h2>
+  <p class="kicker">Tips, dates, corrections and every source behind this issue.</p>
+  <ol><li>Tip of the week</li><li>Chat question</li><li>Coming up</li><li>Correction corner</li><li>Source index</li></ol>
+  <div class="foot"><span>DEC 7–13, 2026</span><span>36 SOURCES</span></div>
+</section>
+<section class="flow s-back">
+  <div class="panels">
+    <div class="panel tip"><div class="who">TIP OF THE WEEK · TANNER FIELDS</div><h3 class="display">Share the link, skip the install</h3><p style="margin:0">With Web Play in beta, a friend on a Chrome laptop can jump into your game from its roblox.com page without installing anything. Voice and party chat aren&#39;t in the browser yet, so plan to text.</p></div>
+    <div class="panel chat"><div class="who" style="color: var(--volt)">CHAT QUESTION</div><h3 class="display">Is cloud gaming real gaming, or Netflix with a controller?</h3>
+      <div class="sides"><span class="slab pink">Real gaming</span><span class="slab cyan">Netflix with a controller</span></div><p style="margin:0">Pick a side in the comments on the Cloud Play episode.</p></div>
+  </div>
+
+  
+  <h2 class="display h-sec">Coming up</h2>
+  <div class="cal">
+    <div class="d s-pc"><div class="when">Dec 14</div><div class="t">Palworld Free Weekend ends</div><div class="n">10 AM Pacific. Saves carry over.</div></div><div class="d s-roblox"><div class="when">Dec 14</div><div class="t">Join friends in reserved servers</div><div class="n">Creator opt-in beta begins.</div></div><div class="d s-pc"><div class="when">Dec 15</div><div class="t">Palworld v1.1 Side by Side</div><div class="n">Pocketpair&#39;s next big update.</div></div><div class="d s-pc"><div class="when">Dec 17</div><div class="t">Steam Winter Sale</div><div class="n">Runs to Jan 4. Awards voting opens.</div></div><div class="d s-roblox"><div class="when">Dec 18</div><div class="t">Brookhaven Winter Festival</div><div class="n">Listed to run to Jan 1.</div></div><div class="d s-console"><div class="when">Jan 8</div><div class="t">Marvel Rivals: Doctor Doom</div><div class="n">Dated at The Game Awards.</div></div><div class="d s-creator"><div class="when">Jan 12</div><div class="t">RejectCharacterDeletions phase 3</div><div class="n">Forced on for every game.</div></div><div class="d s-creator"><div class="when">Jan 21</div><div class="t">ProductId sunset</div><div class="n">GetProductInfoAsync changes.</div></div><div class="d s-pc"><div class="when">Feb 4</div><div class="t">Metro 2039</div><div class="n">4A Games.</div></div><div class="d s-console"><div class="when">Mar 18</div><div class="t">The Duskbloods</div><div class="n">Switch 2.</div></div><div class="d s-pc"><div class="when">Apr 7</div><div class="t">EXODUS</div><div class="n">2027. Demo out now.</div></div><div class="d s-console"><div class="when">Apr 27</div><div class="t">Injustice 3</div><div class="n">Dated at The Game Awards.</div></div>
+  </div>
+  
+
+  
+
+  <div class="corner">
+    <div class="box"><span class="bug CORRECTION">Correction corner</span>
+      <h3>Nothing to fix this week</h3><p>When we get something wrong, it gets corrected here and on the episode.</p>
+    </div>
+    <div class="box newsroom"><span class="bug RUMOR">From the newsroom</span><h3>Incident report #001</h3><p>At 09:14 the field correspondent was asked to &#39;test the new button.&#39; The button was the fire alarm. The newsroom has been relocated to the parking lot for the duration of this issue. Morale is high. Coffee is not.</p><div class="sig">— Randy &#34;RAMPAGE&#34; Johnston</div></div>
+  </div>
+
+  <div class="index" id="sources">
+    <h2 class="display h-sec">Source index</h2>
+    <p class="policy" style="margin:0 0 10px">Every factual sentence in this issue traces to a numbered source above. Official sources come first; press reports are named in the story, and rumours are labelled. Third-party images are official press or store material, credited where used. Button Smasher Mag (BS Weekly) is published every Monday by Button Smasher Media. Animated characters, AI voices. Facts are sourced; jokes are not.</p>
+    <ol>
+      <li><span class="n">[1]</span><span><span class="o">Roblox Newsroom</span> · <a href="https://about.roblox.com/newsroom/2026/12/new-riot-games-titles-now-available-on-roblox">New Riot Games titles now available on Roblox</a><br><span class="u">https://about.roblox.com/newsroom/2026/12/new-riot-games-titles-now-available-on-roblox</span></span></li>
+      <li><span class="n">[2]</span><span><span class="o">Riot Games</span> · <a href="https://www.riotgames.com/en/news/league-tft-roblox-games">League and TFT games on Roblox</a><br><span class="u">https://www.riotgames.com/en/news/league-tft-roblox-games</span></span></li>
+      <li><span class="n">[3]</span><span><span class="o">Gematsu</span> · <a href="https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced">The Game Awards 2026 winners announced</a><br><span class="u">https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced</span></span></li>
+      <li><span class="n">[4]</span><span><span class="o">Video Games Chronicle</span> · <a href="https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/">The Game Awards 2026: complete list of winners</a><br><span class="u">https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/</span></span></li>
+      <li><span class="n">[5]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467">Introducing Cloud Play: smoother, more stable gameplay on lower-end devices</a><br><span class="u">https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467</span></span></li>
+      <li><span class="n">[6]</span><span><span class="o">Roblox Help Center</span> · <a href="https://en.help.roblox.com/hc/en-us/articles/56518775783444-Play-Roblox-with-Cloud-Play">Play Roblox with Cloud Play</a><br><span class="u">https://en.help.roblox.com/hc/en-us/articles/56518775783444-Play-Roblox-with-Cloud-Play</span></span></li>
+      <li><span class="n">[7]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667">Web Play public beta now rolling out</a><br><span class="u">https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667</span></span></li>
+      <li><span class="n">[8]</span><span><span class="o">Roblox Newsroom</span> · <a href="https://about.roblox.com/newsroom/2026/12/how-roblox-made-it-possible-to-load-games-in-browser">How Roblox made it possible to load games in browser</a><br><span class="u">https://about.roblox.com/newsroom/2026/12/how-roblox-made-it-possible-to-load-games-in-browser</span></span></li>
+      <li><span class="n">[9]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/introducing-spawn-effects/5022561/1">Introducing Spawn Effects</a><br><span class="u">https://devforum.roblox.com/t/introducing-spawn-effects/5022561/1</span></span></li>
+      <li><span class="n">[10]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773">A reminder about third-party apps, launchers, and extensions</a><br><span class="u">https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773</span></span></li>
+      <li><span class="n">[11]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081/1">[Beta] Let players join friends in reserved servers</a><br><span class="u">https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081/1</span></span></li>
+      <li><span class="n">[12]</span><span><span class="o">Endgame Tools</span> · <a href="https://endgametools.com/en/roblox/news/roblox-christmas-2026">Roblox Christmas 2026: every game&#39;s event and its dates</a><br><span class="u">https://endgametools.com/en/roblox/news/roblox-christmas-2026</span></span></li>
+      <li><span class="n">[13]</span><span><span class="o">Pocketpair on Steam</span> · <a href="https://store.steampowered.com/news/app/1623730/view/1851729137115638">Free Weekend announcement</a><br><span class="u">https://store.steampowered.com/news/app/1623730/view/1851729137115638</span></span></li>
+      <li><span class="n">[14]</span><span><span class="o">Pocketpair on Steam</span> · <a href="https://store.steampowered.com/news/app/1623730/view/1851095567575831">v1.1 Side by Side update</a><br><span class="u">https://store.steampowered.com/news/app/1623730/view/1851095567575831</span></span></li>
+      <li><span class="n">[15]</span><span><span class="o">EXODUS team on Steam</span> · <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116997">EXODUS demo out now, new trailer, and pre-orders</a><br><span class="u">https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116997</span></span></li>
+      <li><span class="n">[16]</span><span><span class="o">Steam</span> · <a href="https://store.steampowered.com/app/3230960/EXODUS/">EXODUS store page</a><br><span class="u">https://store.steampowered.com/app/3230960/EXODUS/</span></span></li>
+      <li><span class="n">[17]</span><span><span class="o">Steamworks (Valve)</span> · <a href="https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale">2026 Winter Sale</a><br><span class="u">https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale</span></span></li>
+      <li><span class="n">[18]</span><span><span class="o">Steam (Valve)</span> · <a href="https://store.steampowered.com/steamawards">The Steam Awards</a><br><span class="u">https://store.steampowered.com/steamawards</span></span></li>
+      <li><span class="n">[19]</span><span><span class="o">Steam Charts</span> · <a href="https://steamcharts.com/app/2694490">Path of Exile 2: concurrent players</a><br><span class="u">https://steamcharts.com/app/2694490</span></span></li>
+      <li><span class="n">[20]</span><span><span class="o">Wccftech</span> · <a href="https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/">Path of Exile 2 aims for 1 million concurrent Steam players at 1.0</a><br><span class="u">https://wccftech.com/path-of-exile-2-concurrent-steam-players-1-million-1-0/</span></span></li>
+      <li><span class="n">[21]</span><span><span class="o">Game Informer</span> · <a href="https://gameinformer.com/gamescom-2026/2026/08/25/path-of-exile-2-launches-in-10-this-december">Path of Exile 2 launches in 1.0 this December</a><br><span class="u">https://gameinformer.com/gamescom-2026/2026/08/25/path-of-exile-2-launches-in-10-this-december</span></span></li>
+      <li><span class="n">[22]</span><span><span class="o">GameSpot</span> · <a href="https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/">The Game Awards 2026: all the biggest announcements and games</a><br><span class="u">https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/</span></span></li>
+      <li><span class="n">[23]</span><span><span class="o">Gematsu</span> · <a href="https://www.gematsu.com/2026/11/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-launches-december-9">Pokémon Pokopia DLC Expansion Pass Part 2 launches December 9</a><br><span class="u">https://www.gematsu.com/2026/11/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-launches-december-9</span></span></li>
+      <li><span class="n">[24]</span><span><span class="o">GosuGamers</span> · <a href="https://www.gosugamers.net/counterstrike/news/79608-furia-defeat-navi-to-win-the-cs2-singapore-major">FURIA defeat NAVI to win the CS2 Singapore Major</a><br><span class="u">https://www.gosugamers.net/counterstrike/news/79608-furia-defeat-navi-to-win-the-cs2-singapore-major</span></span></li>
+      <li><span class="n">[25]</span><span><span class="o">Dust2.in</span> · <a href="https://www.dust2.in/news/80972/furia-wins-pgl-singapore-major-2026">FURIA wins PGL Singapore Major 2026</a><br><span class="u">https://www.dust2.in/news/80972/furia-wins-pgl-singapore-major-2026</span></span></li>
+      <li><span class="n">[26]</span><span><span class="o">esports.gg</span> · <a href="https://esports.gg/news/counter-strike-2/playoffs-cs2-singapore-major-2026-results/">Playoffs at CS2 Singapore Major: overview, results</a><br><span class="u">https://esports.gg/news/counter-strike-2/playoffs-cs2-singapore-major-2026-results/</span></span></li>
+      <li><span class="n">[27]</span><span><span class="o">Game Developer</span> · <a href="https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million">Tencent infuses Ubisoft with nearly $500 million</a><br><span class="u">https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million</span></span></li>
+      <li><span class="n">[28]</span><span><span class="o">MP1st</span> · <a href="https://mp1st.com/news/200-game-studios-closed-14666-job-cuts-2026">Over 200 game studios have closed in last four years</a><br><span class="u">https://mp1st.com/news/200-game-studios-closed-14666-job-cuts-2026</span></span></li>
+      <li><span class="n">[29]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799">[Studio Beta] High-Fidelity Motion</a><br><span class="u">https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799</span></span></li>
+      <li><span class="n">[30]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583">[Early Access] Richer, more believable materials</a><br><span class="u">https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583</span></span></li>
+      <li><span class="n">[31]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517">Introducing Roblox Archives (.rbx)</a><br><span class="u">https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517</span></span></li>
+      <li><span class="n">[32]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158">Observability: session browser, client logs and server management</a><br><span class="u">https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158</span></span></li>
+      <li><span class="n">[33]</span><span><span class="o">Roblox Creator Docs</span> · <a href="https://create.roblox.com/docs/production/promotion/content-ratings#free-form-user-creation">Content ratings: free-form user creation</a><br><span class="u">https://create.roblox.com/docs/production/promotion/content-ratings#free-form-user-creation</span></span></li>
+      <li><span class="n">[34]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988">Weekly Recap: December 7 – December 11, 2026</a><br><span class="u">https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988</span></span></li>
+      <li><span class="n">[35]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/action-required-workspacerejectcharacterdeletions/2196175">Action required: Workspace.RejectCharacterDeletions</a><br><span class="u">https://devforum.roblox.com/t/action-required-workspacerejectcharacterdeletions/2196175</span></span></li>
+      <li><span class="n">[36]</span><span><span class="o">Roblox DevForum</span> · <a href="https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794">Sunsetting ProductId in GetProductInfoAsync()</a><br><span class="u">https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794</span></span></li>
+    </ol>
+    
+  </div>
+</section>
+
+
+
+<!-- BACK COVER -->
+<footer class="page cover back">
+  <div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" preserveAspectRatio="xMidYMid slice"><defs>
+  <radialGradient id="ca-glow" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="1150">
+    <stop offset="0" stop-color="#FF2E88" stop-opacity=".95"/><stop offset=".3" stop-color="#C4115F" stop-opacity=".7"/>
+    <stop offset=".62" stop-color="#1A0B2E" stop-opacity=".95"/><stop offset="1" stop-color="#0E0619"/>
+  </radialGradient>
+  <pattern id="ca-dots" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+    <circle cx="11" cy="11" r="5.2" fill="#0A0A0F"/></pattern>
+  <pattern id="ca-dots2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+    <circle cx="8" cy="8" r="3.4" fill="#00C2FF"/></pattern>
+  <radialGradient id="ca-dotfade" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="900">
+    <stop offset=".18" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="ca-dotmask"><rect width="1700" height="1100" fill="url(#ca-dotfade)"/></mask>
+  <linearGradient id="ca-cornerfade" x1="0" y1="1" x2=".55" y2=".3"><stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="ca-cornermask"><rect width="1700" height="1100" fill="url(#ca-cornerfade)"/></mask>
+</defs><rect width="1700" height="1100" fill="#0E0619"/><rect width="1700" height="1100" fill="url(#ca-glow)"/><polygon points="1395,440 3789,608 3741,947" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3645,1276 3503,1587" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3318,1876 3094,2135" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 2836,2359 2548,2545" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 2237,2688 1908,2784" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 1570,2834 1227,2834" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 888,2786 559,2690" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 248,2548 -41,2363" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -300,2139 -524,1881" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -710,1593 -853,1282" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -949,953 -999,615" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -999,272 -951,-67" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -855,-396 -713,-707" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -528,-996 -304,-1255" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 -46,-1479 242,-1665" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 553,-1808 882,-1904" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 1220,-1954 1563,-1954" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 1902,-1906 2231,-1810" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 2542,-1668 2831,-1483" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3090,-1259 3314,-1001" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3500,-713 3643,-402" fill="#ffffff" fill-opacity="0.055"/><polygon points="1395,440 3739,-73 3789,265" fill="#ffffff" fill-opacity="0.055"/><rect width="1700" height="1100" fill="url(#ca-dots)" mask="url(#ca-dotmask)" opacity=".55"/><rect width="1700" height="1100" fill="url(#ca-dots2)" mask="url(#ca-cornermask)" opacity=".5"/><polygon points="1676.7,510.6 1557.7,525.1 1623.9,630.9 1508.6,586.2 1521.2,719.0 1434.1,604.4 1387.6,715.7 1355.9,614.5 1263.4,683.1 1297.6,561.1 1148.5,602.5 1255.7,497.5 1115.9,463.3 1253.1,420.3 1152.3,328.5 1292.5,355.5 1240.4,222.8 1345.6,296.7 1368.0,174.4 1425.9,287.2 1504.8,180.9 1493.4,326.1 1623.5,253.4 1553.8,373.2 1675.0,380.0 1562.3,449.2" fill="#00C2FF"/><polygon points="1646.7,486.6 1527.7,501.1 1593.9,606.9 1478.6,562.2 1491.2,695.0 1404.1,580.4 1357.6,691.7 1325.9,590.5 1233.4,659.1 1267.6,537.1 1118.5,578.5 1225.7,473.5 1085.9,439.3 1223.1,396.3 1122.3,304.5 1262.5,331.5 1210.4,198.8 1315.6,272.7 1338.0,150.4 1395.9,263.2 1474.8,156.9 1463.4,302.1 1593.5,229.4 1523.8,349.2 1645.0,356.0 1532.3,425.2" fill="#FF2E88"/><polygon points="1660.7,496.6 1541.7,511.1 1607.9,616.9 1492.6,572.2 1505.2,705.0 1418.1,590.4 1371.6,701.7 1339.9,600.5 1247.4,669.1 1281.6,547.1 1132.5,588.5 1239.7,483.5 1099.9,449.3 1237.1,406.3 1136.3,314.5 1276.5,341.5 1224.4,208.8 1329.6,282.7 1352.0,160.4 1409.9,273.2 1488.8,166.9 1477.4,312.1 1607.5,239.4 1537.8,359.2 1659.0,366.0 1546.3,435.2" fill="#FFE600" stroke="#0A0A0F" stroke-width="13" stroke-linejoin="round"/><polygon points="1560.8,502.8 1487.1,505.2 1517.4,575.4 1449.3,541.7 1441.6,611.8 1398.7,558.8 1356.1,629.4 1343.8,551.7 1277.0,588.2 1305.9,511.9 1228.3,515.5 1284.9,463.0 1221.6,430.6 1291.4,410.5 1247.9,351.4 1313.3,359.6 1303.3,284.3 1363.2,332.9 1389.0,260.7 1417.9,337.9 1471.9,287.1 1468.7,357.1 1543.1,336.5 1504.0,400.6 1579.6,417.5 1503.9,455.6" fill="#F7F3EA" fill-opacity=".9"/></svg></div>
+  <div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" preserveAspectRatio="xMidYMid slice"><defs>
+  <radialGradient id="ca-glow" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="1150">
+    <stop offset="0" stop-color="#FF2E88" stop-opacity=".95"/><stop offset=".3" stop-color="#C4115F" stop-opacity=".7"/>
+    <stop offset=".62" stop-color="#1A0B2E" stop-opacity=".95"/><stop offset="1" stop-color="#0E0619"/>
+  </radialGradient>
+  <pattern id="ca-dots" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+    <circle cx="11" cy="11" r="5.2" fill="#0A0A0F"/></pattern>
+  <pattern id="ca-dots2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+    <circle cx="8" cy="8" r="3.4" fill="#00C2FF"/></pattern>
+  <radialGradient id="ca-dotfade" gradientUnits="userSpaceOnUse" cx="1395" cy="440" r="900">
+    <stop offset=".18" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="ca-dotmask"><rect width="1700" height="1100" fill="url(#ca-dotfade)"/></mask>
+  <linearGradient id="ca-cornerfade" x1="0" y1="1" x2=".55" y2=".3"><stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="ca-cornermask"><rect width="1700" height="1100" fill="url(#ca-cornerfade)"/></mask>
+</defs><g transform="translate(1401 484) scale(1.08)">
+  <ellipse cx="0" cy="34" rx="150" ry="74" fill="#0A0A0F"/>
+  <ellipse cx="0" cy="16" rx="140" ry="68" fill="#F7F3EA" stroke="#0A0A0F" stroke-width="9"/>
+  <ellipse cx="0" cy="6" rx="112" ry="50" fill="#0A0A0F" fill-opacity=".28"/>
+  <path d="M-108 12.8 L-108 -3.1999999999999957 A108 52 0 0 1 108 -3.1999999999999957 L108 12.8 A108 52 0 0 1 -108 12.8 Z" fill="#C4115F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="-3.1999999999999957" rx="108" ry="52" fill="#FF2E88" stroke="#0A0A0F" stroke-width="9"/>
+  <ellipse cx="-38" cy="-17.199999999999996" rx="38" ry="14" fill="#fff" fill-opacity=".75" transform="rotate(-8 -38 -17.199999999999996)"/>
+</g><path d="M1365 -337 A1289 1289 0 0 1 1429 262" fill="none" stroke="#F7F3EA" stroke-opacity="0.34" stroke-width="30" stroke-linecap="round"/><path d="M1252 -297 A1169 1169 0 0 1 1310 246" fill="none" stroke="#F7F3EA" stroke-opacity="0.26" stroke-width="18" stroke-linecap="round"/><path d="M1153 -261 A1064 1064 0 0 1 1205 233" fill="none" stroke="#F7F3EA" stroke-opacity="0.2" stroke-width="10" stroke-linecap="round"/><g opacity=".45" transform="translate(172 119) rotate(14.44)" stroke="none" stroke-width="11" stroke-linejoin="round">
+  <rect x="-40" y="-29" width="919.4068938379221" height="58" rx="29" fill="#0A0A0F"/>
+  <rect x="-28" y="-20" width="895.4068938379221" height="40" rx="20" fill="#0A0A0F" stroke="none"/>
+  
+  <path d="M869.4068938379221 -17 L1015.4068938379221 -29 L1015.4068938379221 29 L869.4068938379221 17 Z" fill="#0A0A0F"/>
+  <path d="M1009.4068938379221 -76 Q995.4068938379221 0 1009.4068938379221 76 L1271.406893837922 102 Q1295.406893837922 0 1271.406893837922 -102 Z" fill="#0A0A0F"/>
+  
+</g><g transform="translate(160 105) rotate(14.44)" stroke="none" stroke-width="11" stroke-linejoin="round">
+  <rect x="-40" y="-29" width="919.4068938379221" height="58" rx="29" fill="#00C2FF"/>
+  <rect x="-28" y="-20" width="895.4068938379221" height="40" rx="20" fill="#00C2FF" stroke="none"/>
+  
+  <path d="M869.4068938379221 -17 L1015.4068938379221 -29 L1015.4068938379221 29 L869.4068938379221 17 Z" fill="#00C2FF"/>
+  <path d="M1009.4068938379221 -76 Q995.4068938379221 0 1009.4068938379221 76 L1271.406893837922 102 Q1295.406893837922 0 1271.406893837922 -102 Z" fill="#00C2FF"/>
+  
+</g><g transform="translate(150 95) rotate(14.44)" stroke="#0A0A0F" stroke-width="11" stroke-linejoin="round">
+  <rect x="-40" y="-29" width="919.4068938379221" height="58" rx="29" fill="#0A0A0F"/>
+  <rect x="-28" y="-20" width="895.4068938379221" height="40" rx="20" fill="#2A1746" stroke="none"/>
+  <rect x="70" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="110" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="150" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="190" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/><rect x="230" y="-27" width="16" height="54" fill="#FF2E88" stroke="#0A0A0F" stroke-width="5"/>
+  <path d="M869.4068938379221 -17 L1015.4068938379221 -29 L1015.4068938379221 29 L869.4068938379221 17 Z" fill="#D99A00"/>
+  <path d="M1009.4068938379221 -76 Q995.4068938379221 0 1009.4068938379221 76 L1271.406893837922 102 Q1295.406893837922 0 1271.406893837922 -102 Z" fill="#FFC81E"/>
+  <rect x="1085.406893837922" y="-43" width="124" height="13" rx="6.5" fill="#0A0A0F"/><rect x="1085.406893837922" y="-6.5" width="124" height="13" rx="6.5" fill="#0A0A0F"/><rect x="1085.406893837922" y="30" width="124" height="13" rx="6.5" fill="#0A0A0F"/><path d="M1043.406893837922 -70 L1255.406893837922 -86" stroke="#FFE98A" stroke-width="14" stroke-linecap="round"/><path d="M300 -14 L859.4068938379221 -14" stroke="#fff" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+</g><g transform="translate(880 345) rotate(-18)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-15.079999999999998 26,-30.159999999999997 52,-15.079999999999998 26,0" fill="#00C2FF"/><polygon points="0,-15.079999999999998 26,0 26,29.9 0,14.82" fill="#0090C0"/><polygon points="26,0 52,-15.079999999999998 52,14.82 26,29.9" fill="#006E96"/></g><g transform="translate(895 530) rotate(24)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-11.6 20,-23.2 40,-11.6 20,0" fill="#F7F3EA"/><polygon points="0,-11.6 20,0 20,23.0 0,11.4" fill="#D9D2C2"/><polygon points="20,0 40,-11.6 40,11.4 20,23.0" fill="#B9B19F"/></g><g transform="translate(1725 140) rotate(12)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-15.079999999999998 26,-30.159999999999997 52,-15.079999999999998 26,0" fill="#FFE600"/><polygon points="0,-15.079999999999998 26,0 26,29.9 0,14.82" fill="#E0B800"/><polygon points="26,0 52,-15.079999999999998 52,14.82 26,29.9" fill="#B89400"/></g><g transform="translate(1680 535) rotate(-10)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-13.919999999999998 24,-27.839999999999996 48,-13.919999999999998 24,0" fill="#FF2E88"/><polygon points="0,-13.919999999999998 24,0 24,27.599999999999998 0,13.68" fill="#C4115F"/><polygon points="24,0 48,-13.919999999999998 48,13.68 24,27.599999999999998" fill="#8E0C45"/></g><g transform="translate(785 560) rotate(40)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-10.44 18,-20.88 36,-10.44 18,0" fill="#00C2FF"/><polygon points="0,-10.44 18,0 18,20.7 0,10.26" fill="#0090C0"/><polygon points="18,0 36,-10.44 36,10.26 18,20.7" fill="#006E96"/></g><g transform="translate(495 400) rotate(15)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-12.76 22,-25.52 44,-12.76 22,0" fill="#F7F3EA"/><polygon points="0,-12.76 22,0 22,25.299999999999997 0,12.539999999999997" fill="#D9D2C2"/><polygon points="22,0 44,-12.76 44,12.539999999999997 22,25.299999999999997" fill="#B9B19F"/></g><g transform="translate(245 770) rotate(-22)" stroke="#0A0A0F" stroke-width="3.3" stroke-linejoin="round"><polygon points="0,-17.4 30,-34.8 60,-17.4 30,0" fill="#FFE600"/><polygon points="0,-17.4 30,0 30,34.5 0,17.1" fill="#E0B800"/><polygon points="30,0 60,-17.4 60,17.1 30,34.5" fill="#B89400"/></g><g transform="translate(635 860) rotate(8)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-9.28 16,-18.56 32,-9.28 16,0" fill="#FF2E88"/><polygon points="0,-9.28 16,0 16,18.4 0,9.12" fill="#C4115F"/><polygon points="16,0 32,-9.28 32,9.12 16,18.4" fill="#8E0C45"/></g><g transform="translate(75 260) rotate(30)" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"><polygon points="0,-10.44 18,-20.88 36,-10.44 18,0" fill="#00C2FF"/><polygon points="0,-10.44 18,0 18,20.7 0,10.26" fill="#0090C0"/><polygon points="18,0 36,-10.44 36,10.26 18,20.7" fill="#006E96"/></g><polygon points="1777.5,333.0 1757.8,330.5 1742.0,342.5 1744.5,322.8 1732.5,307.0 1752.2,309.5 1768.0,297.5 1765.5,317.2" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.6" stroke-linejoin="round"/><polygon points="1285.7,682.5 1268.9,683.4 1257.5,695.7 1256.6,678.9 1244.3,667.5 1261.1,666.6 1272.5,654.3 1273.4,671.1" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.1" stroke-linejoin="round"/><polygon points="714.3,115.2 699.2,117.3 689.8,129.3 687.7,114.2 675.7,104.8 690.8,102.7 700.2,90.7 702.3,105.8" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"/><polygon points="410.9,622.3 392.0,628.4 382.7,645.9 376.6,627.0 359.1,617.7 378.0,611.6 387.3,594.1 393.4,613.0" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.6" stroke-linejoin="round"/><polygon points="159.5,506.8 147.3,506.3 138.2,514.5 138.7,502.3 130.5,493.2 142.7,493.7 151.8,485.5 151.3,497.7" fill="#FFE600" stroke="#0A0A0F" stroke-width="3.0" stroke-linejoin="round"/></svg></div>
+  <div class="tagline">Facts sourced.<br><em>Jokes not.</em></div>
+  <div class="copy">
+    <h2><span>Smash</span><span>the follow</span><span>button</span></h2>
+    <div class="socials"><a href="https://www.tiktok.com/@buttonsmashermedia"><span class="slab pink">TikTok</span></a><a href="https://www.youtube.com/@buttonsmashermedia"><span class="slab cyan">YouTube</span></a><a href="https://www.instagram.com/buttonsmashermedia"><span class="slab volt">Instagram</span></a></div>
+    <div class="handle">@buttonsmashermedia everywhere</div>
+    <div class="next slab paper">Next issue: Monday, Dec 21</div>
+  </div>
+  <a class="qr" href="https://buttonsmashermedia.com"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="segno"><path class="qrline" stroke="#0a0a0f" d="M0 0.5h7m2 0h6m1 0h1m1 0h1m3 0h7m-29 1h1m5 0h1m2 0h2m2 0h1m2 0h1m2 0h2m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h2m1 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m6 0h1m1 0h2m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m5 0h2m6 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m2 0h4m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-19 1h1m3 0h2m1 0h2m1 0h1m-20 1h1m2 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h3m1 0h2m1 0h1m-24 1h3m1 0h2m1 0h3m3 0h1m1 0h1m1 0h1m1 0h7m-29 1h3m3 0h6m1 0h1m1 0h4m1 0h2m3 0h2m1 0h1m-29 1h4m13 0h1m3 0h1m2 0h2m1 0h2m-25 1h1m1 0h1m3 0h1m1 0h1m3 0h2m1 0h1m3 0h1m1 0h1m2 0h1m-26 1h2m2 0h2m5 0h5m3 0h1m1 0h1m1 0h3m-29 1h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h2m1 0h1m3 0h1m1 0h1m3 0h1m-28 1h1m1 0h1m1 0h1m3 0h1m3 0h2m1 0h4m2 0h2m1 0h1m2 0h1m-29 1h1m1 0h2m1 0h3m1 0h3m2 0h1m2 0h1m1 0h3m-22 1h2m1 0h2m5 0h2m1 0h1m2 0h3m3 0h4m2 0h1m-26 1h1m2 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m3 0h1m-27 1h2m1 0h1m1 0h1m2 0h3m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m-28 1h2m1 0h1m2 0h2m2 0h2m1 0h3m1 0h1m2 0h6m1 0h2m-21 1h1m1 0h2m1 0h1m1 0h6m3 0h1m1 0h1m1 0h1m-29 1h7m7 0h2m1 0h4m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m4 0h4m1 0h5m3 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h2m3 0h7m2 0h2m-29 1h1m1 0h3m1 0h1m5 0h2m3 0h2m4 0h1m2 0h2m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h2m1 0h4m3 0h1m1 0h2m-29 1h1m5 0h1m1 0h1m2 0h2m2 0h3m2 0h1m1 0h2m1 0h1m1 0h2m-29 1h7m4 0h2m3 0h2m2 0h1m3 0h1m2 0h1"/></svg><span>SCAN ME</span></a>
+  <div class="strip"><span>BUTTON SMASHER MEDIA</span><span>BUTTON SMASHER MAG · #001</span><span>BUTTONSMASHERMEDIA.COM</span></div>
+  <div class="scan"></div>
+</footer>
+</div>
+</body>
+</html>
