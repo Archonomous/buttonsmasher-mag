@@ -1,1 +1,60 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Button Smasher Mag archive</title><body style="font-family:system-ui;background:#1A0B2E;color:#F7F3EA;max-width:640px;margin:40px auto;padding:0 20px"><h1>Button Smasher Mag</h1><p><a style="color:#00C2FF" href="2026-W50/">Latest issue</a></p><ul><li><a href="2026-W50/">2026-W50</a> · <a href="2026-W50/bsm_2026-W50.pdf">PDF</a></li></ul></body>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Button Smasher Mag: the week in games, every Monday</title>
+<meta name="description" content="Button Smasher Mag is the free weekly gaming magazine from Button Smasher Media. Facts sourced, jokes not.">
+<meta property="og:title" content="Button Smasher Mag"><meta property="og:image" content="https://mag.buttonsmashermedia.com/2026-W50/hero.png">
+<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face { font-family: Bungee; src: url(2026-W50/fonts/bungee-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Archivo; font-weight: 400; src: url(2026-W50/fonts/archivo-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Archivo; font-weight: 900; font-style: italic; src: url(2026-W50/fonts/archivo-latin-900-italic.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Space Mono"; font-weight: 700; src: url(2026-W50/fonts/space-mono-latin-700-normal.woff2) format("woff2"); font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Archivo, Arial, sans-serif; background: #1A0B2E; color: #F7F3EA; line-height: 1.5;
+  background-image: radial-gradient(rgba(255,46,136,.16) 1.5px, transparent 1.6px); background-size: 18px 18px; }
+a { color: inherit; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 28px 22px 60px; }
+.osd { font: 700 12px "Space Mono", monospace; letter-spacing: .16em; color: #7CFF6B; display: flex; justify-content: space-between; gap: 12px; }
+h1 { font: 400 clamp(44px, 10vw, 104px)/.86 Bungee, "Arial Black", sans-serif; margin: 18px 0 0; text-shadow: .045em .05em 0 #FF2E88, -.03em -.02em 0 #00C2FF; }
+h1 b { display: inline-block; font: 900 italic .42em Archivo, sans-serif; background: #FFE600; color: #0A0A0F; padding: .1em .45em; transform: rotate(-4deg);
+  text-shadow: none; box-shadow: .18em .18em 0 #00C2FF; vertical-align: .5em; margin-left: .2em; }
+.tag { font: 900 italic clamp(18px, 3vw, 26px)/1.2 Archivo, sans-serif; text-transform: uppercase; margin: 18px 0 0; color: #FFE600; }
+.hero { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: 36px; align-items: center; margin-top: 34px; }
+.hero img { width: 100%; display: block; border: 4px solid #0A0A0F; box-shadow: 12px 12px 0 #FF2E88; transform: rotate(-1.5deg); }
+.kick { font: 700 12px "Space Mono", monospace; letter-spacing: .16em; background: #FF2E88; color: #fff; padding: 3px 10px; display: inline-block; }
+h2 { font: 400 clamp(30px, 5vw, 50px)/.92 Bungee, "Arial Black", sans-serif; margin: 14px 0 12px; color: #FFE600; text-shadow: .06em .06em 0 #0A0A0F; }
+.btn { display: inline-block; font: 900 italic 18px Archivo, sans-serif; text-transform: uppercase; text-decoration: none; background: #00C2FF; color: #0A0A0F;
+  padding: 11px 20px; box-shadow: 5px 5px 0 #0A0A0F; margin: 6px 12px 6px 0; }
+.btn.alt { background: #F7F3EA; }
+.signup { margin-top: 30px; background: #0A0A0F; padding: 22px 22px 16px; box-shadow: 8px 8px 0 #FFE600; }
+.signup label { display: block; font: 900 italic 20px/1.2 Archivo, sans-serif; text-transform: uppercase; margin-bottom: 12px; }
+.signup .row { display: flex; gap: 10px; flex-wrap: wrap; }
+.signup input { flex: 1 1 220px; min-width: 0; font: 400 17px Archivo, sans-serif; padding: 12px 14px; border: 3px solid #F7F3EA; background: #F7F3EA; color: #0A0A0F; }
+.signup button { font: 900 italic 18px Archivo, sans-serif; text-transform: uppercase; background: #FF2E88; color: #fff; border: 0; padding: 12px 22px; cursor: pointer; box-shadow: 4px 4px 0 #00C2FF; }
+.signup .fine { font: 700 11px "Space Mono", monospace; letter-spacing: .08em; opacity: .75; margin: 12px 0 0; }
+h3 { font: 400 26px Bungee, "Arial Black", sans-serif; margin: 64px 0 18px; border-top: 6px solid #F7F3EA; padding-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 26px; }
+.card { text-decoration: none; display: block; }
+.card img { width: 100%; display: block; border: 3px solid #0A0A0F; box-shadow: 6px 6px 0 #00C2FF; }
+.card .no { display: block; font: 700 12px "Space Mono", monospace; letter-spacing: .14em; color: #7CFF6B; margin-top: 14px; }
+.card .hl { display: block; font: 900 italic 18px/1.1 Archivo, sans-serif; text-transform: uppercase; }
+.card .dt { display: block; font-size: 13px; opacity: .75; }
+footer { margin-top: 64px; font: 700 12px "Space Mono", monospace; letter-spacing: .1em; display: flex; flex-wrap: wrap; gap: 8px 22px; opacity: .85; }
+@media (max-width: 720px) { .hero { grid-template-columns: 1fr; } .hero img { max-width: 380px; margin: 0 auto; } }
+</style></head><body><div class="wrap">
+<div class="osd"><span>&#9679; REC CH 03</span><span>BS WEEKLY &middot; EVERY MONDAY</span></div>
+<h1>Button<br>Smasher<b>MAG</b></h1>
+<p class="tag">The week in games. Facts sourced. Jokes not.</p>
+<div class="hero">
+  <a href="2026-W50/"><img src="2026-W50/hero.png" alt="Cover of issue 001: Riot raids Roblox"></a>
+  <div>
+    <span class="kick">LATEST &middot; ISSUE #001 &middot; DEC 7–13, 2026</span>
+    <h2>Riot raids Roblox</h2>
+    <a class="btn" href="2026-W50/">Read the issue</a><a class="btn alt" href="2026-W50/bsm_2026-W50.pdf">Get the PDF</a>
+    <form id="subscribe" class="signup" action="https://app.kit.com/forms/10327386/subscriptions" method="post"><label for="em">Get the mag every Monday, 6 AM ET. Free.</label><div class="row"><input id="em" type="email" name="email_address" placeholder="you@example.com" required autocomplete="email"><button type="submit">Subscribe</button></div><p class="fine">One email a week. Unsubscribe any time.</p></form>
+  </div>
+</div>
+<h3>Every issue</h3>
+<div class="grid"><a class="card" href="2026-W50/"><img src="2026-W50/hero.png" alt="Issue 001 cover" loading="lazy"><span class="no">#001</span><span class="hl">Riot raids Roblox</span><span class="dt">Dec 7–13, 2026</span></a></div>
+<footer><span>BUTTON SMASHER MEDIA</span><a href="https://www.tiktok.com/@buttonsmashermedia">TikTok</a><a href="https://www.youtube.com/@buttonsmashermedia">YouTube</a><a href="https://www.instagram.com/buttonsmashermedia">Instagram</a><a href="https://buttonsmashermedia.com">BUTTONSMASHERMEDIA.COM</a></footer>
+</div></body></html>
